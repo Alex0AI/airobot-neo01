@@ -52,3 +52,12 @@ Six Node domain tests cover artifact lineage, command guards, persistence, denie
 ### Legacy product concept
 
 The earlier NEO-01 concept site is preserved under `docs/`. Its third-party media references are documented in [MEDIA_ATTRIBUTION.md](MEDIA_ATTRIBUTION.md). The new platform does not depend on those media assets. Project licensing remains to be determined.
+
+
+## Studio Creator — interactive robot creation workspace
+
+[Creator source](docs/creator/) · [Hosted workspace](https://airobot-studio-one.anfalfoissotte.chatgpt.site) · [Model asset guide](docs/creator/THIRD_PARTY_NOTICES.md)
+
+The new Creator workspace in `docs/creator/` adds appearance customization, timed motion editing, local skills, virtual joint recording and JSON project import/export. It also includes local STL/GLB preview and the official Apache-2.0 Microduck MJCF joint hierarchy. The existing `docs/studio/` platform is retained.
+
+Microduck STL meshes are not bundled: they are separately licensed CC BY-NC-SA 4.0. The app can read matching local files that you are authorized to use. Full physics simulation, policy training and real-device deployment remain unimplemented. See the Creator README for validation status and import limitations.
