@@ -6,7 +6,7 @@
 
 The home page now opens the AIROBOT robot workbench, recreated from the supplied MissionGet robot-workbench reference. It includes a local Three.js rehearsal environment, supply-delivery demonstrations, a rule-based planner, demonstration recording and simulation receipts. All robot motion and telemetry are simulations; no physical device is connected.
 
-The academy indexes 57 public resources across eight topics, with search, filters, bookmarks and original source links. Chinese and English are editorially maintained; 106 additional machine-translated interface/resource catalogs are cached in the repository. No live translation service is needed to load those catalogs. Original learning materials remain on their providers' websites.
+The academy indexes public resources across eight topics, with search, filters, bookmarks and original source links. Chinese and English are editorially maintained; 106 additional machine-translated interface/resource catalogs are cached in the repository. No live translation service is needed to load those catalogs. Original learning materials remain on their providers' websites.
 
 Run `npm ci`, `npm run dev`, `npm test` and `npm run check`. GitHub Pages deploys the complete `docs/` directory. The resource crawler runs daily at 10:20 Asia/Shanghai and stores its public-source metadata/check report. It respects robots.txt, uses a bounded seed/discovery list, and does not claim exhaustive web coverage.
 
