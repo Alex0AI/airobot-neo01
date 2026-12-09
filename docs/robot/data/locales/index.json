@@ -1,0 +1,432 @@
+{
+  "generatedAt": "2026-12-09T09:28:28.854Z",
+  "provider": "Google Translate",
+  "machineTranslated": true,
+  "languages": [
+    {
+      "code": "fr",
+      "name": "Français"
+    },
+    {
+      "code": "ja",
+      "name": "日本語"
+    },
+    {
+      "code": "ko",
+      "name": "한국어"
+    },
+    {
+      "code": "de",
+      "name": "Deutsch"
+    },
+    {
+      "code": "es",
+      "name": "Español"
+    },
+    {
+      "code": "pt",
+      "name": "Português"
+    },
+    {
+      "code": "ar",
+      "name": "العربية"
+    },
+    {
+      "code": "zh-TW",
+      "name": "繁體中文"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "hi",
+      "name": "हिन्दी"
+    },
+    {
+      "code": "it",
+      "name": "Italiano"
+    },
+    {
+      "code": "vi",
+      "name": "Tiếng Việt"
+    },
+    {
+      "code": "tr",
+      "name": "Türkçe"
+    },
+    {
+      "code": "nl",
+      "name": "Nederlands"
+    },
+    {
+      "code": "th",
+      "name": "ไทย"
+    },
+    {
+      "code": "id",
+      "name": "Bahasa Indonesia"
+    },
+    {
+      "code": "pl",
+      "name": "Polski"
+    },
+    {
+      "code": "sv",
+      "name": "Svenska"
+    },
+    {
+      "code": "uk",
+      "name": "Українська"
+    },
+    {
+      "code": "fi",
+      "name": "Suomi"
+    },
+    {
+      "code": "da",
+      "name": "Dansk"
+    },
+    {
+      "code": "no",
+      "name": "Norsk"
+    },
+    {
+      "code": "el",
+      "name": "Ελληνικά"
+    },
+    {
+      "code": "cs",
+      "name": "Čeština"
+    },
+    {
+      "code": "fa",
+      "name": "فارسی"
+    },
+    {
+      "code": "bn",
+      "name": "বাংলা"
+    },
+    {
+      "code": "he",
+      "name": "עברית"
+    },
+    {
+      "code": "te",
+      "name": "తెలుగు"
+    },
+    {
+      "code": "ta",
+      "name": "தமிழ்"
+    },
+    {
+      "code": "ur",
+      "name": "اردو"
+    },
+    {
+      "code": "ms",
+      "name": "Bahasa Melayu"
+    },
+    {
+      "code": "sq",
+      "name": "Shqip"
+    },
+    {
+      "code": "sw",
+      "name": "Kiswahili"
+    },
+    {
+      "code": "af",
+      "name": "Afrikaans"
+    },
+    {
+      "code": "hy",
+      "name": "Հայերեն"
+    },
+    {
+      "code": "am",
+      "name": "አማርኛ"
+    },
+    {
+      "code": "az",
+      "name": "Azərbaycan"
+    },
+    {
+      "code": "eu",
+      "name": "Euskara"
+    },
+    {
+      "code": "be",
+      "name": "Беларуская"
+    },
+    {
+      "code": "bg",
+      "name": "Български"
+    },
+    {
+      "code": "ca",
+      "name": "Català"
+    },
+    {
+      "code": "ceb",
+      "name": "Cebuano"
+    },
+    {
+      "code": "bs",
+      "name": "Bosanski"
+    },
+    {
+      "code": "co",
+      "name": "Corsu"
+    },
+    {
+      "code": "hr",
+      "name": "Hrvatski"
+    },
+    {
+      "code": "eo",
+      "name": "Esperanto"
+    },
+    {
+      "code": "tl",
+      "name": "Filipino"
+    },
+    {
+      "code": "et",
+      "name": "Eesti"
+    },
+    {
+      "code": "fy",
+      "name": "Frysk"
+    },
+    {
+      "code": "ka",
+      "name": "ქართული"
+    },
+    {
+      "code": "gu",
+      "name": "ગુજરાતી"
+    },
+    {
+      "code": "gl",
+      "name": "Galego"
+    },
+    {
+      "code": "ht",
+      "name": "Kreyòl ayisyen"
+    },
+    {
+      "code": "ha",
+      "name": "Hausa"
+    },
+    {
+      "code": "haw",
+      "name": "ʻŌlelo Hawaiʻi"
+    },
+    {
+      "code": "hu",
+      "name": "Magyar"
+    },
+    {
+      "code": "is",
+      "name": "Íslenska"
+    },
+    {
+      "code": "ig",
+      "name": "Igbo"
+    },
+    {
+      "code": "ga",
+      "name": "Gaeilge"
+    },
+    {
+      "code": "kn",
+      "name": "ಕನ್ನಡ"
+    },
+    {
+      "code": "jv",
+      "name": "Basa Jawa"
+    },
+    {
+      "code": "kk",
+      "name": "Қазақ"
+    },
+    {
+      "code": "km",
+      "name": "ខ្មែរ"
+    },
+    {
+      "code": "ku",
+      "name": "Kurdî"
+    },
+    {
+      "code": "ky",
+      "name": "Кыргызча"
+    },
+    {
+      "code": "rw",
+      "name": "Kinyarwanda"
+    },
+    {
+      "code": "lo",
+      "name": "ລາວ"
+    },
+    {
+      "code": "la",
+      "name": "Latina"
+    },
+    {
+      "code": "lt",
+      "name": "Lietuvių"
+    },
+    {
+      "code": "lv",
+      "name": "Latviešu"
+    },
+    {
+      "code": "mk",
+      "name": "Македонски"
+    },
+    {
+      "code": "lb",
+      "name": "Lëtzebuergesch"
+    },
+    {
+      "code": "ml",
+      "name": "മലയാളം"
+    },
+    {
+      "code": "mg",
+      "name": "Malagasy"
+    },
+    {
+      "code": "mr",
+      "name": "मराठी"
+    },
+    {
+      "code": "mt",
+      "name": "Malti"
+    },
+    {
+      "code": "mi",
+      "name": "Māori"
+    },
+    {
+      "code": "ne",
+      "name": "नेपाली"
+    },
+    {
+      "code": "my",
+      "name": "မြန်မာ"
+    },
+    {
+      "code": "mn",
+      "name": "Монгол"
+    },
+    {
+      "code": "or",
+      "name": "ଓଡ଼ିଆ"
+    },
+    {
+      "code": "ny",
+      "name": "Chichewa"
+    },
+    {
+      "code": "pa",
+      "name": "ਪੰਜਾਬੀ"
+    },
+    {
+      "code": "ps",
+      "name": "پښتو"
+    },
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "sm",
+      "name": "Gagana Samoa"
+    },
+    {
+      "code": "gd",
+      "name": "Gàidhlig"
+    },
+    {
+      "code": "st",
+      "name": "Sesotho"
+    },
+    {
+      "code": "sr",
+      "name": "Српски"
+    },
+    {
+      "code": "sd",
+      "name": "سنڌي"
+    },
+    {
+      "code": "si",
+      "name": "සිංහල"
+    },
+    {
+      "code": "sn",
+      "name": "Shona"
+    },
+    {
+      "code": "sk",
+      "name": "Slovenčina"
+    },
+    {
+      "code": "sl",
+      "name": "Slovenščina"
+    },
+    {
+      "code": "su",
+      "name": "Basa Sunda"
+    },
+    {
+      "code": "so",
+      "name": "Soomaali"
+    },
+    {
+      "code": "tg",
+      "name": "Тоҷикӣ"
+    },
+    {
+      "code": "tt",
+      "name": "Татарча"
+    },
+    {
+      "code": "tk",
+      "name": "Türkmen"
+    },
+    {
+      "code": "uz",
+      "name": "O‘zbek"
+    },
+    {
+      "code": "ug",
+      "name": "ئۇيغۇرچە"
+    },
+    {
+      "code": "cy",
+      "name": "Cymraeg"
+    },
+    {
+      "code": "xh",
+      "name": "isiXhosa"
+    },
+    {
+      "code": "yo",
+      "name": "Yorùbá"
+    },
+    {
+      "code": "yi",
+      "name": "ייִדיש"
+    },
+    {
+      "code": "zu",
+      "name": "isiZulu"
+    }
+  ],
+  "failures": []
+}

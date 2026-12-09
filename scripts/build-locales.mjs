@@ -1,0 +1,15 @@
+// Build cached machine translations of public interface/resource summaries.
+// Optional authoring tool, never needed to run the website or deploy Pages.
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import path from 'node:path';
+import {en,languages} from '../docs/robot/i18n.js';
+const root=path.resolve(import.meta.dirname,'../docs/robot/data');
+const catalog=JSON.parse(await readFile(path.join(root,'resources.json'),'utf8'));
+const source={...en,category_foundations:'Foundations & math',category_ros:'ROS & development',category_simulation:'Simulation & digital twins',category_control:'Control & motion planning',category_perception:'Perception & navigation',category_learning:'Robot learning',category_hardware:'Open hardware',category_datasets:'Datasets & research'};
+for(const r of catalog.resources){source['title_'+r.id]=r.title;source['description_'+r.id]=r.description;}
+const entries=Object.entries(source),chunks=[];let chunk=[],size=0;for(const entry of entries){if(size+entry[1].length>3800&&chunk.length){chunks.push(chunk);chunk=[];size=0;}chunk.push(entry);size+=entry[1].length+1;}if(chunk.length)chunks.push(chunk);
+await mkdir(path.join(root,'locales'),{recursive:true});
+async function translate(entries,language){const url=new URL('https://translate.googleapis.com/translate_a/single');url.search=new URLSearchParams({client:'gtx',sl:'en',tl:language,dt:'t',q:entries.map(e=>e[1]).join('\n')});const response=await fetch(url,{signal:AbortSignal.timeout(25000)});if(!response.ok)throw Error('HTTP '+response.status);const result=await response.json();const lines=result[0].map(s=>s[0]||'').join('').trim().split('\n');if(lines.length!==entries.length)throw Error('Translation line count mismatch '+lines.length+'/'+entries.length);return Object.fromEntries(entries.map(([key],i)=>[key,lines[i].trim()]));}
+const codes=process.argv.includes('--common')?['zh-TW','ja','ko','fr','de','es','pt','ru','ar','hi']:Object.keys(languages).filter(c=>c!=='fil');let cursor=0,done=0;const results=[];
+await Promise.all(Array.from({length:5},async()=>{while(cursor<codes.length){const code=codes[cursor++];let data={},error;for(let attempt=0;attempt<2;attempt++){try{for(const chunk of chunks)Object.assign(data,await translate(chunk,code));error=null;break;}catch(e){error=e;await new Promise(r=>setTimeout(r,1200));}}if(error){console.log('FAILED '+code+': '+error.message);results.push({code,status:'failed',error:error.message});continue;}await writeFile(path.join(root,'locales',code+'.json'),JSON.stringify({language:code,name:languages[code],machineTranslated:true,generatedAt:new Date().toISOString(),strings:data})+'\n');results.push({code,status:'ok'});console.log(`${++done}/${codes.length} locale ${code}: ${Object.keys(data).length} strings`);}}));
+await writeFile(path.join(root,'locales/index.json'),JSON.stringify({generatedAt:new Date().toISOString(),provider:'Google Translate',machineTranslated:true,languages:results.filter(r=>r.status==='ok').map(r=>({code:r.code,name:languages[r.code]})),failures:results.filter(r=>r.status!=='ok')},null,2)+'\n');console.log('Cached '+done+' machine-translated languages.');

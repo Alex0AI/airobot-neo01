@@ -1,0 +1,1 @@
+{"name":"airobot-workbench","private":true,"type":"module","scripts":{"dev":"node scripts/serve.mjs","test":"node --test tests/*.test.mjs","crawl":"node scripts/crawl-resources.mjs","check":"node scripts/check.mjs"},"engines":{"node":">=22"},"devDependencies":{"robots-parser":"3.0.1"}}
