@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:31:48.257Z",
+  "generatedAt": "2026-12-10T16:55:09.583Z",
   "results": [
     {
       "id": "mit-underactuated",
@@ -56,16 +56,16 @@
       "sourceTitle": "robotics-course (Robotics Course)"
     },
     {
-      "id": "lerobot-code",
-      "url": "https://github.com/huggingface/lerobot",
-      "status": "ok",
-      "sourceTitle": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning · GitHub"
-    },
-    {
       "id": "isaaclab",
       "url": "https://isaac-sim.github.io/IsaacLab/",
       "status": "ok",
       "sourceTitle": "Redirecting to the latest Isaac Lab documentation"
+    },
+    {
+      "id": "lerobot-code",
+      "url": "https://github.com/huggingface/lerobot",
+      "status": "ok",
+      "sourceTitle": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning · GitHub"
     },
     {
       "id": "isaacsim",
@@ -74,16 +74,16 @@
       "sourceTitle": "What Is Isaac Sim? — Isaac Sim Documentation"
     },
     {
-      "id": "lerobot-docs",
-      "url": "https://huggingface.co/docs/lerobot/index",
-      "status": "ok",
-      "sourceTitle": "LeRobot · Hugging Face"
-    },
-    {
       "id": "mujoco",
       "url": "https://mujoco.readthedocs.io/en/stable/overview.html",
       "status": "ok",
       "sourceTitle": "Overview - MuJoCo Documentation"
+    },
+    {
+      "id": "lerobot-docs",
+      "url": "https://huggingface.co/docs/lerobot/index",
+      "status": "ok",
+      "sourceTitle": "LeRobot · Hugging Face"
     },
     {
       "id": "drake",
@@ -121,11 +121,6 @@
       "sourceTitle": "GitHub - SteveMacenski/slam_toolbox: Slam Toolbox for lifelong mapping and localization in potentially massive maps with ROS · GitHub"
     },
     {
-      "id": "d2l",
-      "url": "https://zh.d2l.ai/",
-      "status": "http-403"
-    },
-    {
       "id": "open3d",
       "url": "https://www.open3d.org/docs/release/",
       "status": "ok",
@@ -136,6 +131,11 @@
       "url": "https://spinningup.openai.com/en/latest/",
       "status": "ok",
       "sourceTitle": "Welcome to Spinning Up in Deep RL! — Spinning Up documentation"
+    },
+    {
+      "id": "d2l",
+      "url": "https://zh.d2l.ai/",
+      "status": "http-403"
     },
     {
       "id": "cs231n",
@@ -156,16 +156,16 @@
       "sourceTitle": "Welcome to PythonRobotics’s documentation! — PythonRobotics documentation"
     },
     {
-      "id": "turtlebot",
-      "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/overview/",
-      "status": "ok",
-      "sourceTitle": "TurtleBot3"
-    },
-    {
       "id": "reachy",
       "url": "https://docs.pollen-robotics.com/",
       "status": "ok",
       "sourceTitle": "Reachy 2 Documentation | Reachy 2"
+    },
+    {
+      "id": "turtlebot",
+      "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/overview/",
+      "status": "ok",
+      "sourceTitle": "TurtleBot3"
     },
     {
       "id": "ardupilot",

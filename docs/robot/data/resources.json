@@ -1,6 +1,6 @@
 {
   "schema": "airobot.resource-index.v1",
-  "generatedAt": "2026-12-09T09:31:48.257Z",
+  "generatedAt": "2026-12-10T16:55:09.583Z",
   "scope": "Bounded public-source index; not an exhaustive index of the web.",
   "policy": "Robots-aware metadata and link collection. No course body text, authentication, or paywall bypass.",
   "resources": [
@@ -25,9 +25,9 @@
         "Northwestern University",
         "Modern Robotics"
       ],
-      "checkedAt": "2026-12-09T09:31:30.447Z",
+      "checkedAt": "2026-12-10T16:54:51.369Z",
       "sourceTitle": "Book Pages – Modern Robotics",
-      "attemptedAt": "2026-12-09T09:31:29.146Z",
+      "attemptedAt": "2026-12-10T16:54:49.918Z",
       "checkStatus": "ok"
     },
     {
@@ -51,9 +51,9 @@
         "MIT",
         "Underactuated Robotics"
       ],
-      "checkedAt": "2026-12-09T09:31:30.370Z",
+      "checkedAt": "2026-12-10T16:54:51.263Z",
       "sourceTitle": "Underactuated Robotics",
-      "attemptedAt": "2026-12-09T09:31:29.146Z",
+      "attemptedAt": "2026-12-10T16:54:49.918Z",
       "checkStatus": "ok"
     },
     {
@@ -77,9 +77,9 @@
         "MIT",
         "Robotic Manipulation"
       ],
-      "checkedAt": "2026-12-09T09:31:30.446Z",
+      "checkedAt": "2026-12-10T16:54:51.341Z",
       "sourceTitle": "Robotic Manipulation",
-      "attemptedAt": "2026-12-09T09:31:29.146Z",
+      "attemptedAt": "2026-12-10T16:54:49.918Z",
       "checkStatus": "ok"
     },
     {
@@ -103,9 +103,9 @@
         "Open Robotics",
         "ROS 2 Tutorials"
       ],
-      "checkedAt": "2026-12-09T09:31:30.726Z",
+      "checkedAt": "2026-12-10T16:54:51.520Z",
       "sourceTitle": "Tutorials — ROS 2 Documentation: Jazzy documentation",
-      "attemptedAt": "2026-12-09T09:31:29.146Z",
+      "attemptedAt": "2026-12-10T16:54:49.918Z",
       "checkStatus": "ok"
     },
     {
@@ -129,9 +129,9 @@
         "Open Robotics",
         "ROS 2 Rolling Documentation"
       ],
-      "checkedAt": "2026-12-09T09:31:31.230Z",
+      "checkedAt": "2026-12-10T16:54:52.114Z",
       "sourceTitle": "ROS 2 Documentation — ROS 2 Documentation: Rolling documentation",
-      "attemptedAt": "2026-12-09T09:31:30.370Z",
+      "attemptedAt": "2026-12-10T16:54:51.264Z",
       "checkStatus": "ok"
     },
     {
@@ -155,9 +155,9 @@
         "Open Robotics",
         "Gazebo Tutorials"
       ],
-      "checkedAt": "2026-12-09T09:31:31.680Z",
+      "checkedAt": "2026-12-10T16:54:52.638Z",
       "sourceTitle": "Getting Started with Gazebo? — Gazebo jetty documentation",
-      "attemptedAt": "2026-12-09T09:31:30.446Z",
+      "attemptedAt": "2026-12-10T16:54:51.341Z",
       "checkStatus": "ok"
     },
     {
@@ -181,9 +181,9 @@
         "Nav2",
         "Navigation2"
       ],
-      "checkedAt": "2026-12-09T09:31:32.379Z",
+      "checkedAt": "2026-12-10T16:54:53.250Z",
       "sourceTitle": "Redirecting",
-      "attemptedAt": "2026-12-09T09:31:31.130Z",
+      "attemptedAt": "2026-12-10T16:54:52.052Z",
       "checkStatus": "ok"
     },
     {
@@ -207,9 +207,9 @@
         "MoveIt",
         "MoveIt 2 Tutorials"
       ],
-      "checkedAt": "2026-12-09T09:31:32.888Z",
+      "checkedAt": "2026-12-10T16:54:53.826Z",
       "sourceTitle": "Tutorials — MoveIt Documentation: Rolling documentation",
-      "attemptedAt": "2026-12-09T09:31:31.790Z",
+      "attemptedAt": "2026-12-10T16:54:52.620Z",
       "checkStatus": "ok"
     },
     {
@@ -233,9 +233,9 @@
         "Hugging Face",
         "Hugging Face Robotics Course"
       ],
-      "checkedAt": "2026-12-09T09:31:33.589Z",
+      "checkedAt": "2026-12-10T16:54:54.520Z",
       "sourceTitle": "robotics-course (Robotics Course)",
-      "attemptedAt": "2026-12-09T09:31:32.380Z",
+      "attemptedAt": "2026-12-10T16:54:53.250Z",
       "checkStatus": "ok"
     },
     {
@@ -259,9 +259,9 @@
         "Hugging Face",
         "LeRobot Documentation"
       ],
-      "checkedAt": "2026-12-09T09:31:36.330Z",
+      "checkedAt": "2026-12-10T16:54:57.364Z",
       "sourceTitle": "LeRobot · Hugging Face",
-      "attemptedAt": "2026-12-09T09:31:33.017Z",
+      "attemptedAt": "2026-12-10T16:54:53.854Z",
       "checkStatus": "ok"
     },
     {
@@ -285,9 +285,9 @@
         "Hugging Face",
         "LeRobot"
       ],
-      "checkedAt": "2026-12-09T09:31:34.945Z",
+      "checkedAt": "2026-12-10T16:54:55.903Z",
       "sourceTitle": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning · GitHub",
-      "attemptedAt": "2026-12-09T09:31:33.446Z",
+      "attemptedAt": "2026-12-10T16:54:54.314Z",
       "checkStatus": "ok"
     },
     {
@@ -311,9 +311,9 @@
         "NVIDIA",
         "Isaac Lab"
       ],
-      "checkedAt": "2026-12-09T09:31:35.853Z",
+      "checkedAt": "2026-12-10T16:54:55.594Z",
       "sourceTitle": "Redirecting to the latest Isaac Lab documentation",
-      "attemptedAt": "2026-12-09T09:31:34.660Z",
+      "attemptedAt": "2026-12-10T16:54:54.393Z",
       "checkStatus": "ok"
     },
     {
@@ -337,9 +337,9 @@
         "NVIDIA",
         "Isaac Sim Documentation"
       ],
-      "checkedAt": "2026-12-09T09:31:36.098Z",
+      "checkedAt": "2026-12-10T16:54:57.005Z",
       "sourceTitle": "What Is Isaac Sim? — Isaac Sim Documentation",
-      "attemptedAt": "2026-12-09T09:31:34.945Z",
+      "attemptedAt": "2026-12-10T16:54:55.595Z",
       "checkStatus": "ok"
     },
     {
@@ -363,9 +363,9 @@
         "Google DeepMind",
         "MuJoCo Documentation"
       ],
-      "checkedAt": "2026-12-09T09:31:36.856Z",
+      "checkedAt": "2026-12-10T16:54:57.048Z",
       "sourceTitle": "Overview - MuJoCo Documentation",
-      "attemptedAt": "2026-12-09T09:31:35.793Z",
+      "attemptedAt": "2026-12-10T16:54:55.903Z",
       "checkStatus": "ok"
     },
     {
@@ -389,9 +389,9 @@
         "Drake",
         "Drake Tutorials"
       ],
-      "checkedAt": "2026-12-09T09:31:36.959Z",
+      "checkedAt": "2026-12-10T16:54:57.966Z",
       "sourceTitle": "Drake: Model-Based Design and Verification for Robotics",
-      "attemptedAt": "2026-12-09T09:31:35.853Z",
+      "attemptedAt": "2026-12-10T16:54:56.745Z",
       "checkStatus": "ok"
     },
     {
@@ -415,9 +415,9 @@
         "Stack of Tasks",
         "Pinocchio"
       ],
-      "checkedAt": "2026-12-09T09:31:37.828Z",
+      "checkedAt": "2026-12-10T16:54:58.275Z",
       "sourceTitle": "GitHub - stack-of-tasks/pinocchio: A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives · GitHub",
-      "attemptedAt": "2026-12-09T09:31:36.857Z",
+      "attemptedAt": "2026-12-10T16:54:57.048Z",
       "checkStatus": "ok"
     },
     {
@@ -441,9 +441,9 @@
         "OMPL",
         "Open Motion Planning Library"
       ],
-      "checkedAt": "2026-12-09T09:31:38.300Z",
+      "checkedAt": "2026-12-10T16:54:59.273Z",
       "sourceTitle": "ompl: The Open Motion Planning Library",
-      "attemptedAt": "2026-12-09T09:31:36.959Z",
+      "attemptedAt": "2026-12-10T16:54:57.966Z",
       "checkStatus": "ok"
     },
     {
@@ -469,7 +469,7 @@
       ],
       "checkedAt": "2026-12-09T09:21:48.452Z",
       "sourceTitle": "OpenCV: OpenCV Tutorials",
-      "attemptedAt": "2026-12-09T09:31:37.124Z",
+      "attemptedAt": "2026-12-10T16:54:58.039Z",
       "checkStatus": "http-403"
     },
     {
@@ -493,9 +493,9 @@
         "Open3D",
         "Open3D Tutorials"
       ],
-      "checkedAt": "2026-12-09T09:31:40.195Z",
+      "checkedAt": "2026-12-10T16:55:00.801Z",
       "sourceTitle": "Open3D 0.19.0 documentation",
-      "attemptedAt": "2026-12-09T09:31:37.656Z",
+      "attemptedAt": "2026-12-10T16:54:58.275Z",
       "checkStatus": "ok"
     },
     {
@@ -519,9 +519,9 @@
         "UZ-SLAMLab",
         "ORB-SLAM3"
       ],
-      "checkedAt": "2026-12-09T09:31:38.725Z",
+      "checkedAt": "2026-12-10T16:54:59.633Z",
       "sourceTitle": "GitHub - UZ-SLAMLab/ORB_SLAM3: ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial and Multi-Map SLAM · GitHub",
-      "attemptedAt": "2026-12-09T09:31:37.828Z",
+      "attemptedAt": "2026-12-10T16:54:58.653Z",
       "checkStatus": "ok"
     },
     {
@@ -545,9 +545,9 @@
         "Steve Macenski",
         "SLAM Toolbox"
       ],
-      "checkedAt": "2026-12-09T09:31:39.606Z",
+      "checkedAt": "2026-12-10T16:55:00.558Z",
       "sourceTitle": "GitHub - SteveMacenski/slam_toolbox: Slam Toolbox for lifelong mapping and localization in potentially massive maps with ROS · GitHub",
-      "attemptedAt": "2026-12-09T09:31:38.300Z",
+      "attemptedAt": "2026-12-10T16:54:59.273Z",
       "checkStatus": "ok"
     },
     {
@@ -571,9 +571,9 @@
         "OpenAI",
         "Spinning Up in Deep RL"
       ],
-      "checkedAt": "2026-12-09T09:31:40.217Z",
+      "checkedAt": "2026-12-10T16:55:01.204Z",
       "sourceTitle": "Welcome to Spinning Up in Deep RL! — Spinning Up documentation",
-      "attemptedAt": "2026-12-09T09:31:38.725Z",
+      "attemptedAt": "2026-12-10T16:54:59.633Z",
       "checkStatus": "ok"
     },
     {
@@ -599,7 +599,7 @@
       ],
       "checkedAt": "2026-12-09T09:21:57.126Z",
       "sourceTitle": "动手学深度学习",
-      "attemptedAt": "2026-12-09T09:31:38.876Z",
+      "attemptedAt": "2026-12-10T16:54:59.874Z",
       "checkStatus": "http-403"
     },
     {
@@ -623,9 +623,9 @@
         "Stanford University",
         "CS231n: Deep Learning for Computer Vision"
       ],
-      "checkedAt": "2026-12-09T09:31:40.933Z",
+      "checkedAt": "2026-12-10T16:55:01.800Z",
       "sourceTitle": "Stanford University CS231n: Deep Learning for Computer Vision",
-      "attemptedAt": "2026-12-09T09:31:39.606Z",
+      "attemptedAt": "2026-12-10T16:55:00.558Z",
       "checkStatus": "ok"
     },
     {
@@ -649,9 +649,9 @@
         "Frank Dellaert & Seth Hutchinson",
         "Robotics Book"
       ],
-      "checkedAt": "2026-12-09T09:31:41.360Z",
+      "checkedAt": "2026-12-10T16:55:02.774Z",
       "sourceTitle": "Robotics Book",
-      "attemptedAt": "2026-12-09T09:31:40.116Z",
+      "attemptedAt": "2026-12-10T16:55:01.219Z",
       "checkStatus": "ok"
     },
     {
@@ -675,9 +675,9 @@
         "Atsushi Sakai",
         "PythonRobotics"
       ],
-      "checkedAt": "2026-12-09T09:31:42.029Z",
+      "checkedAt": "2026-12-10T16:55:03.116Z",
       "sourceTitle": "Welcome to PythonRobotics’s documentation! — PythonRobotics documentation",
-      "attemptedAt": "2026-12-09T09:31:40.934Z",
+      "attemptedAt": "2026-12-10T16:55:01.800Z",
       "checkStatus": "ok"
     },
     {
@@ -701,9 +701,9 @@
         "ROBOTIS",
         "TurtleBot3 e-Manual"
       ],
-      "checkedAt": "2026-12-09T09:31:42.411Z",
+      "checkedAt": "2026-12-10T16:55:03.639Z",
       "sourceTitle": "TurtleBot3",
-      "attemptedAt": "2026-12-09T09:31:41.047Z",
+      "attemptedAt": "2026-12-10T16:55:01.801Z",
       "checkStatus": "ok"
     },
     {
@@ -727,9 +727,9 @@
         "Pollen Robotics",
         "Reachy Documentation"
       ],
-      "checkedAt": "2026-12-09T09:31:42.502Z",
+      "checkedAt": "2026-12-10T16:55:03.275Z",
       "sourceTitle": "Reachy 2 Documentation | Reachy 2",
-      "attemptedAt": "2026-12-09T09:31:41.360Z",
+      "attemptedAt": "2026-12-10T16:55:02.006Z",
       "checkStatus": "ok"
     },
     {
@@ -753,9 +753,9 @@
         "ArduPilot",
         "ArduPilot Documentation"
       ],
-      "checkedAt": "2026-12-09T09:31:42.790Z",
+      "checkedAt": "2026-12-10T16:55:03.992Z",
       "sourceTitle": "ArduPilot Documentation — ArduPilot documentation",
-      "attemptedAt": "2026-12-09T09:31:41.410Z",
+      "attemptedAt": "2026-12-10T16:55:02.774Z",
       "checkStatus": "ok"
     },
     {
@@ -779,9 +779,9 @@
         "PX4",
         "PX4 User Guide"
       ],
-      "checkedAt": "2026-12-09T09:31:43.770Z",
+      "checkedAt": "2026-12-10T16:55:04.640Z",
       "sourceTitle": "PX4 Autopilot User Guide | PX4 Guide (main)",
-      "attemptedAt": "2026-12-09T09:31:42.029Z",
+      "attemptedAt": "2026-12-10T16:55:03.116Z",
       "checkStatus": "ok"
     },
     {
@@ -805,9 +805,9 @@
         "Open X-Embodiment Collaboration",
         "Open X-Embodiment"
       ],
-      "checkedAt": "2026-12-09T09:31:43.652Z",
+      "checkedAt": "2026-12-10T16:55:04.500Z",
       "sourceTitle": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
-      "attemptedAt": "2026-12-09T09:31:42.502Z",
+      "attemptedAt": "2026-12-10T16:55:03.275Z",
       "checkStatus": "ok"
     },
     {
@@ -831,9 +831,9 @@
         "DROID Collaboration",
         "DROID Dataset"
       ],
-      "checkedAt": "2026-12-09T09:31:43.921Z",
+      "checkedAt": "2026-12-10T16:55:05.139Z",
       "sourceTitle": "DROID: A Large-Scale In-the-Wild Robot Manipulation Dataset",
-      "attemptedAt": "2026-12-09T09:31:42.790Z",
+      "attemptedAt": "2026-12-10T16:55:03.992Z",
       "checkStatus": "ok"
     },
     {
@@ -857,9 +857,9 @@
         "ARISE Initiative",
         "robomimic"
       ],
-      "checkedAt": "2026-12-09T09:31:44.672Z",
+      "checkedAt": "2026-12-10T16:55:05.665Z",
       "sourceTitle": "robomimic",
-      "attemptedAt": "2026-12-09T09:31:43.539Z",
+      "attemptedAt": "2026-12-10T16:55:04.500Z",
       "checkStatus": "ok"
     },
     {
@@ -883,9 +883,9 @@
         "ARISE Initiative",
         "robosuite"
       ],
-      "checkedAt": "2026-12-09T09:31:44.786Z",
+      "checkedAt": "2026-12-10T16:55:06.079Z",
       "sourceTitle": "robosuite | robosuite: A Modular Simulation Framework and Benchmark for Robot Learning",
-      "attemptedAt": "2026-12-09T09:31:43.652Z",
+      "attemptedAt": "2026-12-10T16:55:04.807Z",
       "checkStatus": "ok"
     },
     {
@@ -909,9 +909,9 @@
         "Farama Foundation",
         "Gymnasium Documentation"
       ],
-      "checkedAt": "2026-12-09T09:31:45.102Z",
+      "checkedAt": "2026-12-10T16:55:06.394Z",
       "sourceTitle": "Gymnasium Documentation",
-      "attemptedAt": "2026-12-09T09:31:43.921Z",
+      "attemptedAt": "2026-12-10T16:55:05.139Z",
       "checkStatus": "ok"
     },
     {
@@ -935,9 +935,9 @@
         "OpenVLA Team",
         "OpenVLA"
       ],
-      "checkedAt": "2026-12-09T09:31:45.792Z",
+      "checkedAt": "2026-12-10T16:55:06.886Z",
       "sourceTitle": "OpenVLA: An Open-Source Vision-Language-Action Model",
-      "attemptedAt": "2026-12-09T09:31:44.672Z",
+      "attemptedAt": "2026-12-10T16:55:05.665Z",
       "checkStatus": "ok"
     },
     {
@@ -961,9 +961,9 @@
         "Robotics: Science and Systems",
         "Robotics: Science and Systems"
       ],
-      "checkedAt": "2026-12-09T09:31:46.107Z",
+      "checkedAt": "2026-12-10T16:55:07.347Z",
       "sourceTitle": "Robotics: Science and Systems - Online Proceedings",
-      "attemptedAt": "2026-12-09T09:31:44.786Z",
+      "attemptedAt": "2026-12-10T16:55:06.079Z",
       "checkStatus": "ok"
     },
     {
@@ -987,9 +987,9 @@
         "Hugging Face",
         "LeRobot Datasets"
       ],
-      "checkedAt": "2026-12-09T09:31:46.229Z",
+      "checkedAt": "2026-12-10T16:55:07.474Z",
       "sourceTitle": "Datasets – Hugging Face",
-      "attemptedAt": "2026-12-09T09:31:45.654Z",
+      "attemptedAt": "2026-12-10T16:55:06.886Z",
       "checkStatus": "ok"
     },
     {
@@ -1013,9 +1013,9 @@
         "Arduino",
         "Arduino Documentation"
       ],
-      "checkedAt": "2026-12-09T09:31:47.033Z",
+      "checkedAt": "2026-12-10T16:55:08.249Z",
       "sourceTitle": "Arduino Documentation",
-      "attemptedAt": "2026-12-09T09:31:45.792Z",
+      "attemptedAt": "2026-12-10T16:55:06.988Z",
       "checkStatus": "ok"
     },
     {
@@ -1039,9 +1039,9 @@
         "MML Book Authors",
         "Mathematics for Machine Learning"
       ],
-      "checkedAt": "2026-12-09T09:31:47.268Z",
+      "checkedAt": "2026-12-10T16:55:08.455Z",
       "sourceTitle": "Mathematics for Machine Learning | Companion webpage to the book “Mathematics for Machine Learning”. Copyright 2020 by Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong. Published by Cambridge University Press.",
-      "attemptedAt": "2026-12-09T09:31:46.107Z",
+      "attemptedAt": "2026-12-10T16:55:07.248Z",
       "checkStatus": "ok"
     },
     {
@@ -1066,7 +1066,7 @@
         "Modern Robotics"
       ],
       "sourceTitle": "Introduction to Rigid-Body Motions – Modern Robotics",
-      "checkedAt": "2026-12-09T09:31:31.130Z",
+      "checkedAt": "2026-12-10T16:54:52.052Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/"
     },
@@ -1092,7 +1092,7 @@
         "ROS 2 Tutorials"
       ],
       "sourceTitle": "Getting started with MVSim — ROS 2 Documentation: Jazzy documentation",
-      "checkedAt": "2026-12-09T09:31:31.790Z",
+      "checkedAt": "2026-12-10T16:54:52.619Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://docs.ros.org/en/jazzy/Tutorials.html"
     },
@@ -1118,9 +1118,35 @@
         "ROS 2 Rolling Documentation"
       ],
       "sourceTitle": "Learning about nodes - tutorial — ROS 2 Documentation: Rolling documentation",
-      "checkedAt": "2026-12-09T09:31:32.348Z",
+      "checkedAt": "2026-12-10T16:54:53.213Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://docs.ros.org/en/rolling/"
+    },
+    {
+      "id": "discovered-8a92e6132456",
+      "title": "Simulation Tutorials — Gazebo jetty documentation",
+      "titleZh": "Simulation Tutorials — Gazebo jetty documentation",
+      "provider": "Open Robotics",
+      "url": "https://gazebosim.org/docs/latest/tutorials/",
+      "category": "simulation",
+      "type": "docs",
+      "level": "beginner",
+      "language": "en",
+      "description": "A public tutorial indexed from the original provider. Open the source for prerequisites and details.",
+      "descriptionZh": "从原始提供方公开页面发现的教程。请前往来源查看先修要求与详细内容。",
+      "icon": "GZ",
+      "color": "#e4b76c",
+      "rank": 43,
+      "access": "open",
+      "tags": [
+        "simulation",
+        "Open Robotics",
+        "Gazebo Tutorials"
+      ],
+      "sourceTitle": "Simulation Tutorials — Gazebo jetty documentation",
+      "checkedAt": "2026-12-10T16:54:53.220Z",
+      "checkStatus": "ok",
+      "discoveredFrom": "https://gazebosim.org/docs/latest/getstarted/"
     },
     {
       "id": "discovered-495443dda187",
@@ -1136,7 +1162,7 @@
       "descriptionZh": "从原始提供方公开页面发现的教程。请前往来源查看先修要求与详细内容。",
       "icon": "ROS",
       "color": "#83b5e7",
-      "rank": 43,
+      "rank": 44,
       "access": "open",
       "tags": [
         "ros",
@@ -1144,7 +1170,7 @@
         "ROS 2 Rolling Documentation"
       ],
       "sourceTitle": "Learning about CLI logging - tutorial — ROS 2 Documentation: Rolling documentation",
-      "checkedAt": "2026-12-09T09:31:33.017Z",
+      "checkedAt": "2026-12-10T16:54:53.854Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://docs.ros.org/en/rolling/"
     },
@@ -1162,7 +1188,7 @@
       "descriptionZh": "从原始提供方公开页面发现的教程。请前往来源查看先修要求与详细内容。",
       "icon": "M2",
       "color": "#99b2e8",
-      "rank": 44,
+      "rank": 45,
       "access": "open",
       "tags": [
         "control",
@@ -1170,35 +1196,9 @@
         "MoveIt 2 Tutorials"
       ],
       "sourceTitle": "Getting Started — MoveIt Documentation: Rolling documentation",
-      "checkedAt": "2026-12-09T09:31:33.446Z",
+      "checkedAt": "2026-12-10T16:54:54.393Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://moveit.picknik.ai/main/doc/tutorials/tutorials.html"
-    },
-    {
-      "id": "discovered-8a92e6132456",
-      "title": "Simulation Tutorials — Gazebo jetty documentation",
-      "titleZh": "Simulation Tutorials — Gazebo jetty documentation",
-      "provider": "Open Robotics",
-      "url": "https://gazebosim.org/docs/latest/tutorials/",
-      "category": "simulation",
-      "type": "docs",
-      "level": "beginner",
-      "language": "en",
-      "description": "A public tutorial indexed from the original provider. Open the source for prerequisites and details.",
-      "descriptionZh": "从原始提供方公开页面发现的教程。请前往来源查看先修要求与详细内容。",
-      "icon": "GZ",
-      "color": "#e4b76c",
-      "rank": 45,
-      "access": "open",
-      "tags": [
-        "simulation",
-        "Open Robotics",
-        "Gazebo Tutorials"
-      ],
-      "sourceTitle": "Simulation Tutorials — Gazebo jetty documentation",
-      "checkedAt": "2026-12-09T09:31:33.598Z",
-      "checkStatus": "ok",
-      "discoveredFrom": "https://gazebosim.org/docs/latest/getstarted/"
     },
     {
       "id": "discovered-e00e44a48930",
@@ -1222,7 +1222,7 @@
         "Hugging Face Robotics Course"
       ],
       "sourceTitle": "Robot Learning: A Tutorial - a Hugging Face Space by lerobot",
-      "checkedAt": "2026-12-09T09:31:34.698Z",
+      "checkedAt": "2026-12-10T16:54:55.629Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://huggingface.co/robotics-course"
     },
@@ -1248,7 +1248,7 @@
         "Hugging Face Robotics Course"
       ],
       "sourceTitle": "robotics-course/images · Hugging Face",
-      "checkedAt": "2026-12-09T09:31:35.793Z",
+      "checkedAt": "2026-12-10T16:54:56.744Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://huggingface.co/robotics-course"
     },
@@ -1274,7 +1274,7 @@
         "Isaac Sim Documentation"
       ],
       "sourceTitle": "Isaac Sim Basic Usage Tutorial — Isaac Sim Documentation",
-      "checkedAt": "2026-12-09T09:31:36.617Z",
+      "checkedAt": "2026-12-10T16:54:57.523Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://docs.isaacsim.omniverse.nvidia.com/latest/"
     },
@@ -1300,7 +1300,7 @@
         "LeRobot Documentation"
       ],
       "sourceTitle": "Introduction to Processors · Hugging Face",
-      "checkedAt": "2026-12-09T09:31:36.989Z",
+      "checkedAt": "2026-12-10T16:54:57.991Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://huggingface.co/docs/lerobot/"
     },
@@ -1326,7 +1326,7 @@
         "Isaac Sim Documentation"
       ],
       "sourceTitle": "Basic Robot Tutorial — Isaac Sim Documentation",
-      "checkedAt": "2026-12-09T09:31:37.124Z",
+      "checkedAt": "2026-12-10T16:54:58.039Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://docs.isaacsim.omniverse.nvidia.com/latest/"
     },
@@ -1352,7 +1352,7 @@
         "LeRobot Documentation"
       ],
       "sourceTitle": "Imitation Learning on Real-World Robots · Hugging Face",
-      "checkedAt": "2026-12-09T09:31:37.656Z",
+      "checkedAt": "2026-12-10T16:54:58.653Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://huggingface.co/docs/lerobot/"
     },
@@ -1378,7 +1378,7 @@
         "Open3D Tutorials"
       ],
       "sourceTitle": "Introduction - Open3D 0.19.0 documentation",
-      "checkedAt": "2026-12-09T09:31:40.803Z",
+      "checkedAt": "2026-12-10T16:55:01.404Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://www.open3d.org/docs/release/"
     },
@@ -1404,7 +1404,7 @@
         "Spinning Up in Deep RL"
       ],
       "sourceTitle": "Introduction — Spinning Up documentation",
-      "checkedAt": "2026-12-09T09:31:41.047Z",
+      "checkedAt": "2026-12-10T16:55:01.801Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://spinningup.openai.com/en/latest/"
     },
@@ -1430,7 +1430,7 @@
         "Open3D Tutorials"
       ],
       "sourceTitle": "Getting started - Open3D 0.19.0 documentation",
-      "checkedAt": "2026-12-09T09:31:41.409Z",
+      "checkedAt": "2026-12-10T16:55:02.006Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://www.open3d.org/docs/release/"
     },
@@ -1456,7 +1456,7 @@
         "TurtleBot3 e-Manual"
       ],
       "sourceTitle": "TurtleBot3",
-      "checkedAt": "2026-12-09T09:31:42.968Z",
+      "checkedAt": "2026-12-10T16:55:04.233Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://emanual.robotis.com/docs/en/platform/turtlebot3/overview/"
     },
@@ -1482,7 +1482,7 @@
         "TurtleBot3 e-Manual"
       ],
       "sourceTitle": "TurtleBot3",
-      "checkedAt": "2026-12-09T09:31:43.539Z",
+      "checkedAt": "2026-12-10T16:55:04.807Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://emanual.robotis.com/docs/en/platform/turtlebot3/overview/"
     },
@@ -1508,7 +1508,7 @@
         "PX4 User Guide"
       ],
       "sourceTitle": "PX4 Autopilot User Guide | PX4 Guide (main)",
-      "checkedAt": "2026-12-09T09:31:44.794Z",
+      "checkedAt": "2026-12-10T16:55:05.682Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://docs.px4.io/main/en/"
     },
@@ -1534,7 +1534,7 @@
         "Gymnasium Documentation"
       ],
       "sourceTitle": "Third-Party Tutorials - Gymnasium Documentation",
-      "checkedAt": "2026-12-09T09:31:45.654Z",
+      "checkedAt": "2026-12-10T16:55:06.988Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://gymnasium.farama.org/"
     },
@@ -1560,7 +1560,7 @@
         "PX4 User Guide"
       ],
       "sourceTitle": "Getting Started | PX4 Guide (main)",
-      "checkedAt": "2026-12-09T09:31:46.368Z",
+      "checkedAt": "2026-12-10T16:55:07.248Z",
       "checkStatus": "ok",
       "discoveredFrom": "https://docs.px4.io/main/en/"
     }
