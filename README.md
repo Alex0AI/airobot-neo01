@@ -1,5 +1,9 @@
 # AIROBOT / 爱洛智能
 
+[全站工作空间](https://alex0ai.github.io/airobot-neo01/platform/#/workbench) · [模块说明](docs/platform/README.md) · [独立后端部署](server/README.md)
+
+新增任务、项目、日历、智能体、协作需求、商城草稿、活动、作品、消息、个人中心与学习空间。前端部署于 GitHub Pages；真实账户、同步、消息及模型能力需要单独部署后端。支付、资金托管和真机服务尚未接入。
+
 ## Robot workbench & robotics academy
 
 [Robot workbench](https://alex0ai.github.io/airobot-neo01/) · [Robotics academy](https://alex0ai.github.io/airobot-neo01/robot/#/learn) · [Implementation notes](docs/robot/README.md)

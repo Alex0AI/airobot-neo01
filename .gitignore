@@ -2,3 +2,9 @@ node_modules/
 .DS_Store
 *.log
 qa-artifacts/
+
+server/.data/
+server/.env
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

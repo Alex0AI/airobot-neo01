@@ -2,7 +2,7 @@ name: Deploy AIROBOT GitHub Pages
 on:
   push:
     branches: [main]
-    paths: ['docs/**', 'scripts/**', 'tests/**', 'package*.json', '.github/workflows/robot-pages.yml']
+    paths: ['docs/**', 'server/**', 'scripts/**', 'tests/**', 'package*.json', '.github/workflows/robot-pages.yml']
   workflow_dispatch:
   workflow_run:
     workflows: ['Refresh robotics resource index']
