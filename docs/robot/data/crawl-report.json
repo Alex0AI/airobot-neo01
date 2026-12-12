@@ -1,12 +1,6 @@
 {
-  "generatedAt": "2026-12-11T18:15:28.504Z",
+  "generatedAt": "2026-12-12T16:56:46.467Z",
   "results": [
-    {
-      "id": "mit-underactuated",
-      "url": "https://underactuated.mit.edu/",
-      "status": "ok",
-      "sourceTitle": "Underactuated Robotics"
-    },
     {
       "id": "mit-manipulation",
       "url": "https://manipulation.mit.edu/",
@@ -14,16 +8,22 @@
       "sourceTitle": "Robotic Manipulation"
     },
     {
-      "id": "ros2-jazzy",
-      "url": "https://docs.ros.org/en/jazzy/Tutorials.html",
+      "id": "mit-underactuated",
+      "url": "https://underactuated.mit.edu/",
       "status": "ok",
-      "sourceTitle": "Tutorials — ROS 2 Documentation: Jazzy documentation"
+      "sourceTitle": "Underactuated Robotics"
     },
     {
       "id": "modern-robotics",
       "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/",
       "status": "ok",
       "sourceTitle": "Book Pages – Modern Robotics"
+    },
+    {
+      "id": "ros2-jazzy",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials.html",
+      "status": "ok",
+      "sourceTitle": "Tutorials — ROS 2 Documentation: Jazzy documentation"
     },
     {
       "id": "ros2-rolling",
@@ -68,16 +68,16 @@
       "sourceTitle": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning · GitHub"
     },
     {
-      "id": "isaacsim",
-      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/",
-      "status": "ok",
-      "sourceTitle": "What Is Isaac Sim? — Isaac Sim Documentation"
-    },
-    {
       "id": "mujoco",
       "url": "https://mujoco.readthedocs.io/en/stable/overview.html",
       "status": "ok",
       "sourceTitle": "Overview - MuJoCo Documentation"
+    },
+    {
+      "id": "isaacsim",
+      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/",
+      "status": "ok",
+      "sourceTitle": "What Is Isaac Sim? — Isaac Sim Documentation"
     },
     {
       "id": "lerobot-docs",
@@ -121,15 +121,21 @@
       "sourceTitle": "GitHub - SteveMacenski/slam_toolbox: Slam Toolbox for lifelong mapping and localization in potentially massive maps with ROS · GitHub"
     },
     {
-      "id": "spinningup",
-      "url": "https://spinningup.openai.com/en/latest/",
+      "id": "open3d",
+      "url": "https://www.open3d.org/docs/release/",
       "status": "ok",
-      "sourceTitle": "Welcome to Spinning Up in Deep RL! — Spinning Up documentation"
+      "sourceTitle": "Open3D 0.19.0 documentation"
     },
     {
       "id": "d2l",
       "url": "https://zh.d2l.ai/",
       "status": "http-403"
+    },
+    {
+      "id": "spinningup",
+      "url": "https://spinningup.openai.com/en/latest/",
+      "status": "ok",
+      "sourceTitle": "Welcome to Spinning Up in Deep RL! — Spinning Up documentation"
     },
     {
       "id": "cs231n",
@@ -150,16 +156,16 @@
       "sourceTitle": "Welcome to PythonRobotics’s documentation! — PythonRobotics documentation"
     },
     {
-      "id": "turtlebot",
-      "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/overview/",
-      "status": "ok",
-      "sourceTitle": "TurtleBot3"
-    },
-    {
       "id": "reachy",
       "url": "https://docs.pollen-robotics.com/",
       "status": "ok",
       "sourceTitle": "Reachy 2 Documentation | Reachy 2"
+    },
+    {
+      "id": "turtlebot",
+      "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/overview/",
+      "status": "ok",
+      "sourceTitle": "TurtleBot3"
     },
     {
       "id": "ardupilot",
@@ -210,21 +216,16 @@
       "sourceTitle": "OpenVLA: An Open-Source Vision-Language-Action Model"
     },
     {
-      "id": "lerobot-data",
-      "url": "https://huggingface.co/datasets?other=lerobot",
-      "status": "ok",
-      "sourceTitle": "Datasets – Hugging Face"
-    },
-    {
-      "id": "open3d",
-      "url": "https://www.open3d.org/docs/release/",
-      "status": "robots-unavailable"
-    },
-    {
       "id": "rss",
       "url": "https://roboticsproceedings.org/",
       "status": "ok",
       "sourceTitle": "Robotics: Science and Systems - Online Proceedings"
+    },
+    {
+      "id": "lerobot-data",
+      "url": "https://huggingface.co/datasets?other=lerobot",
+      "status": "ok",
+      "sourceTitle": "Datasets – Hugging Face"
     },
     {
       "id": "arduino",
