@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-12T16:56:46.467Z",
+  "generatedAt": "2026-12-13T16:03:06.320Z",
   "results": [
-    {
-      "id": "mit-manipulation",
-      "url": "https://manipulation.mit.edu/",
-      "status": "ok",
-      "sourceTitle": "Robotic Manipulation"
-    },
     {
       "id": "mit-underactuated",
       "url": "https://underactuated.mit.edu/",
       "status": "ok",
       "sourceTitle": "Underactuated Robotics"
+    },
+    {
+      "id": "mit-manipulation",
+      "url": "https://manipulation.mit.edu/",
+      "status": "ok",
+      "sourceTitle": "Robotic Manipulation"
     },
     {
       "id": "modern-robotics",
@@ -68,16 +68,16 @@
       "sourceTitle": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning · GitHub"
     },
     {
-      "id": "mujoco",
-      "url": "https://mujoco.readthedocs.io/en/stable/overview.html",
-      "status": "ok",
-      "sourceTitle": "Overview - MuJoCo Documentation"
-    },
-    {
       "id": "isaacsim",
       "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/",
       "status": "ok",
       "sourceTitle": "What Is Isaac Sim? — Isaac Sim Documentation"
+    },
+    {
+      "id": "mujoco",
+      "url": "https://mujoco.readthedocs.io/en/stable/overview.html",
+      "status": "ok",
+      "sourceTitle": "Overview - MuJoCo Documentation"
     },
     {
       "id": "lerobot-docs",
@@ -101,12 +101,7 @@
       "id": "ompl",
       "url": "https://ompl.kavrakilab.org/",
       "status": "ok",
-      "sourceTitle": "ompl: The Open Motion Planning Library"
-    },
-    {
-      "id": "opencv",
-      "url": "https://docs.opencv.org/4.x/d9/df8/tutorial_root.html",
-      "status": "http-403"
+      "sourceTitle": "Open Motion Planning Library"
     },
     {
       "id": "orbslam",
@@ -115,16 +110,15 @@
       "sourceTitle": "GitHub - UZ-SLAMLab/ORB_SLAM3: ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial and Multi-Map SLAM · GitHub"
     },
     {
+      "id": "opencv",
+      "url": "https://docs.opencv.org/4.x/d9/df8/tutorial_root.html",
+      "status": "http-403"
+    },
+    {
       "id": "slam-toolbox",
       "url": "https://github.com/SteveMacenski/slam_toolbox",
       "status": "ok",
       "sourceTitle": "GitHub - SteveMacenski/slam_toolbox: Slam Toolbox for lifelong mapping and localization in potentially massive maps with ROS · GitHub"
-    },
-    {
-      "id": "open3d",
-      "url": "https://www.open3d.org/docs/release/",
-      "status": "ok",
-      "sourceTitle": "Open3D 0.19.0 documentation"
     },
     {
       "id": "d2l",
@@ -156,16 +150,16 @@
       "sourceTitle": "Welcome to PythonRobotics’s documentation! — PythonRobotics documentation"
     },
     {
-      "id": "reachy",
-      "url": "https://docs.pollen-robotics.com/",
-      "status": "ok",
-      "sourceTitle": "Reachy 2 Documentation | Reachy 2"
-    },
-    {
       "id": "turtlebot",
       "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/overview/",
       "status": "ok",
       "sourceTitle": "TurtleBot3"
+    },
+    {
+      "id": "reachy",
+      "url": "https://docs.pollen-robotics.com/",
+      "status": "ok",
+      "sourceTitle": "Reachy 2 Documentation | Reachy 2"
     },
     {
       "id": "ardupilot",
@@ -174,16 +168,16 @@
       "sourceTitle": "ArduPilot Documentation — ArduPilot documentation"
     },
     {
-      "id": "openx",
-      "url": "https://robotics-transformer-x.github.io/",
-      "status": "ok",
-      "sourceTitle": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models"
-    },
-    {
       "id": "px4",
       "url": "https://docs.px4.io/main/en/",
       "status": "ok",
       "sourceTitle": "PX4 Autopilot User Guide | PX4 Guide (main)"
+    },
+    {
+      "id": "openx",
+      "url": "https://robotics-transformer-x.github.io/",
+      "status": "ok",
+      "sourceTitle": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models"
     },
     {
       "id": "droid",
@@ -216,16 +210,21 @@
       "sourceTitle": "OpenVLA: An Open-Source Vision-Language-Action Model"
     },
     {
-      "id": "rss",
-      "url": "https://roboticsproceedings.org/",
-      "status": "ok",
-      "sourceTitle": "Robotics: Science and Systems - Online Proceedings"
-    },
-    {
       "id": "lerobot-data",
       "url": "https://huggingface.co/datasets?other=lerobot",
       "status": "ok",
       "sourceTitle": "Datasets – Hugging Face"
+    },
+    {
+      "id": "open3d",
+      "url": "https://www.open3d.org/docs/release/",
+      "status": "robots-unavailable"
+    },
+    {
+      "id": "rss",
+      "url": "https://roboticsproceedings.org/",
+      "status": "ok",
+      "sourceTitle": "Robotics: Science and Systems - Online Proceedings"
     },
     {
       "id": "arduino",
