@@ -1,12 +1,6 @@
 {
-  "generatedAt": "2026-12-17T08:29:52.076Z",
+  "generatedAt": "2026-12-18T08:20:56.439Z",
   "results": [
-    {
-      "id": "mit-manipulation",
-      "url": "https://manipulation.mit.edu/",
-      "status": "ok",
-      "sourceTitle": "Robotic Manipulation"
-    },
     {
       "id": "mit-underactuated",
       "url": "https://underactuated.mit.edu/",
@@ -14,16 +8,22 @@
       "sourceTitle": "Underactuated Robotics"
     },
     {
-      "id": "modern-robotics",
-      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/",
+      "id": "mit-manipulation",
+      "url": "https://manipulation.mit.edu/",
       "status": "ok",
-      "sourceTitle": "Book Pages – Modern Robotics"
+      "sourceTitle": "Robotic Manipulation"
     },
     {
       "id": "ros2-jazzy",
       "url": "https://docs.ros.org/en/jazzy/Tutorials.html",
       "status": "ok",
       "sourceTitle": "Tutorials — ROS 2 Documentation: Jazzy documentation"
+    },
+    {
+      "id": "modern-robotics",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/",
+      "status": "ok",
+      "sourceTitle": "Book Pages – Modern Robotics"
     },
     {
       "id": "ros2-rolling",
@@ -68,16 +68,16 @@
       "sourceTitle": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning · GitHub"
     },
     {
-      "id": "isaacsim",
-      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/",
-      "status": "ok",
-      "sourceTitle": "What Is Isaac Sim? — Isaac Sim Documentation"
-    },
-    {
       "id": "mujoco",
       "url": "https://mujoco.readthedocs.io/en/stable/overview.html",
       "status": "ok",
       "sourceTitle": "Overview - MuJoCo Documentation"
+    },
+    {
+      "id": "isaacsim",
+      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/",
+      "status": "ok",
+      "sourceTitle": "What Is Isaac Sim? — Isaac Sim Documentation"
     },
     {
       "id": "lerobot-docs",
@@ -86,16 +86,16 @@
       "sourceTitle": "LeRobot · Hugging Face"
     },
     {
-      "id": "pinocchio",
-      "url": "https://github.com/stack-of-tasks/pinocchio",
-      "status": "ok",
-      "sourceTitle": "GitHub - stack-of-tasks/pinocchio: A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives · GitHub"
-    },
-    {
       "id": "drake",
       "url": "https://drake.mit.edu/",
       "status": "ok",
       "sourceTitle": "Drake: Model-Based Design and Verification for Robotics"
+    },
+    {
+      "id": "pinocchio",
+      "url": "https://github.com/stack-of-tasks/pinocchio",
+      "status": "ok",
+      "sourceTitle": "GitHub - stack-of-tasks/pinocchio: A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives · GitHub"
     },
     {
       "id": "ompl",
@@ -113,6 +113,12 @@
       "url": "https://github.com/UZ-SLAMLab/ORB_SLAM3",
       "status": "ok",
       "sourceTitle": "GitHub - UZ-SLAMLab/ORB_SLAM3: ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial and Multi-Map SLAM · GitHub"
+    },
+    {
+      "id": "open3d",
+      "url": "https://www.open3d.org/docs/release/",
+      "status": "ok",
+      "sourceTitle": "Open3D 0.19.0 documentation"
     },
     {
       "id": "slam-toolbox",
@@ -222,21 +228,16 @@
       "sourceTitle": "Datasets – Hugging Face"
     },
     {
-      "id": "open3d",
-      "url": "https://www.open3d.org/docs/release/",
-      "status": "robots-unavailable"
+      "id": "mathematics",
+      "url": "https://mml-book.github.io/",
+      "status": "ok",
+      "sourceTitle": "Mathematics for Machine Learning | Companion webpage to the book “Mathematics for Machine Learning”. Copyright 2020 by Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong. Published by Cambridge University Press."
     },
     {
       "id": "arduino",
       "url": "https://docs.arduino.cc/",
       "status": "ok",
       "sourceTitle": "Arduino Documentation"
-    },
-    {
-      "id": "mathematics",
-      "url": "https://mml-book.github.io/",
-      "status": "ok",
-      "sourceTitle": "Mathematics for Machine Learning | Companion webpage to the book “Mathematics for Machine Learning”. Copyright 2020 by Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong. Published by Cambridge University Press."
     }
   ]
 }
