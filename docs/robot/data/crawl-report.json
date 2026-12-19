@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:20:56.439Z",
+  "generatedAt": "2026-12-19T07:57:48.921Z",
   "results": [
     {
       "id": "mit-underactuated",
@@ -14,16 +14,16 @@
       "sourceTitle": "Robotic Manipulation"
     },
     {
-      "id": "ros2-jazzy",
-      "url": "https://docs.ros.org/en/jazzy/Tutorials.html",
-      "status": "ok",
-      "sourceTitle": "Tutorials — ROS 2 Documentation: Jazzy documentation"
-    },
-    {
       "id": "modern-robotics",
       "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/",
       "status": "ok",
       "sourceTitle": "Book Pages – Modern Robotics"
+    },
+    {
+      "id": "ros2-jazzy",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials.html",
+      "status": "ok",
+      "sourceTitle": "Tutorials — ROS 2 Documentation: Jazzy documentation"
     },
     {
       "id": "ros2-rolling",
@@ -56,22 +56,16 @@
       "sourceTitle": "robotics-course (Robotics Course)"
     },
     {
-      "id": "isaaclab",
-      "url": "https://isaac-sim.github.io/IsaacLab/",
-      "status": "ok",
-      "sourceTitle": "Redirecting to the latest Isaac Lab documentation"
-    },
-    {
       "id": "lerobot-code",
       "url": "https://github.com/huggingface/lerobot",
       "status": "ok",
       "sourceTitle": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning · GitHub"
     },
     {
-      "id": "mujoco",
-      "url": "https://mujoco.readthedocs.io/en/stable/overview.html",
+      "id": "isaaclab",
+      "url": "https://isaac-sim.github.io/IsaacLab/",
       "status": "ok",
-      "sourceTitle": "Overview - MuJoCo Documentation"
+      "sourceTitle": "Redirecting to the latest Isaac Lab documentation"
     },
     {
       "id": "isaacsim",
@@ -80,22 +74,28 @@
       "sourceTitle": "What Is Isaac Sim? — Isaac Sim Documentation"
     },
     {
+      "id": "mujoco",
+      "url": "https://mujoco.readthedocs.io/en/stable/overview.html",
+      "status": "ok",
+      "sourceTitle": "Overview - MuJoCo Documentation"
+    },
+    {
       "id": "lerobot-docs",
       "url": "https://huggingface.co/docs/lerobot/index",
       "status": "ok",
       "sourceTitle": "LeRobot · Hugging Face"
     },
     {
-      "id": "drake",
-      "url": "https://drake.mit.edu/",
-      "status": "ok",
-      "sourceTitle": "Drake: Model-Based Design and Verification for Robotics"
-    },
-    {
       "id": "pinocchio",
       "url": "https://github.com/stack-of-tasks/pinocchio",
       "status": "ok",
       "sourceTitle": "GitHub - stack-of-tasks/pinocchio: A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives · GitHub"
+    },
+    {
+      "id": "drake",
+      "url": "https://drake.mit.edu/",
+      "status": "ok",
+      "sourceTitle": "Drake: Model-Based Design and Verification for Robotics"
     },
     {
       "id": "ompl",
@@ -115,18 +115,6 @@
       "sourceTitle": "GitHub - UZ-SLAMLab/ORB_SLAM3: ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial and Multi-Map SLAM · GitHub"
     },
     {
-      "id": "open3d",
-      "url": "https://www.open3d.org/docs/release/",
-      "status": "ok",
-      "sourceTitle": "Open3D 0.19.0 documentation"
-    },
-    {
-      "id": "slam-toolbox",
-      "url": "https://github.com/SteveMacenski/slam_toolbox",
-      "status": "ok",
-      "sourceTitle": "GitHub - SteveMacenski/slam_toolbox: Slam Toolbox for lifelong mapping and localization in potentially massive maps with ROS · GitHub"
-    },
-    {
       "id": "spinningup",
       "url": "https://spinningup.openai.com/en/latest/",
       "status": "ok",
@@ -136,6 +124,12 @@
       "id": "d2l",
       "url": "https://zh.d2l.ai/",
       "status": "http-403"
+    },
+    {
+      "id": "slam-toolbox",
+      "url": "https://github.com/SteveMacenski/slam_toolbox",
+      "status": "ok",
+      "sourceTitle": "GitHub - SteveMacenski/slam_toolbox: Slam Toolbox for lifelong mapping and localization in potentially massive maps with ROS · GitHub"
     },
     {
       "id": "cs231n",
@@ -162,22 +156,16 @@
       "sourceTitle": "Reachy 2 Documentation | Reachy 2"
     },
     {
-      "id": "turtlebot",
-      "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/overview/",
-      "status": "ok",
-      "sourceTitle": "TurtleBot3"
-    },
-    {
       "id": "ardupilot",
       "url": "https://ardupilot.org/ardupilot/",
       "status": "ok",
       "sourceTitle": "ArduPilot Documentation — ArduPilot documentation"
     },
     {
-      "id": "px4",
-      "url": "https://docs.px4.io/main/en/",
+      "id": "turtlebot",
+      "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/overview/",
       "status": "ok",
-      "sourceTitle": "PX4 Autopilot User Guide | PX4 Guide (main)"
+      "sourceTitle": "TurtleBot3"
     },
     {
       "id": "openx",
@@ -186,16 +174,22 @@
       "sourceTitle": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models"
     },
     {
-      "id": "droid",
-      "url": "https://droid-dataset.github.io/",
+      "id": "px4",
+      "url": "https://docs.px4.io/main/en/",
       "status": "ok",
-      "sourceTitle": "DROID: A Large-Scale In-the-Wild Robot Manipulation Dataset"
+      "sourceTitle": "PX4 Autopilot User Guide | PX4 Guide (main)"
     },
     {
       "id": "robomimic",
       "url": "https://robomimic.github.io/",
       "status": "ok",
       "sourceTitle": "robomimic"
+    },
+    {
+      "id": "droid",
+      "url": "https://droid-dataset.github.io/",
+      "status": "ok",
+      "sourceTitle": "DROID: A Large-Scale In-the-Wild Robot Manipulation Dataset"
     },
     {
       "id": "robosuite",
@@ -216,28 +210,33 @@
       "sourceTitle": "OpenVLA: An Open-Source Vision-Language-Action Model"
     },
     {
-      "id": "rss",
-      "url": "https://roboticsproceedings.org/",
-      "status": "ok",
-      "sourceTitle": "Robotics: Science and Systems - Online Proceedings"
-    },
-    {
       "id": "lerobot-data",
       "url": "https://huggingface.co/datasets?other=lerobot",
       "status": "ok",
       "sourceTitle": "Datasets – Hugging Face"
     },
     {
-      "id": "mathematics",
-      "url": "https://mml-book.github.io/",
+      "id": "rss",
+      "url": "https://roboticsproceedings.org/",
       "status": "ok",
-      "sourceTitle": "Mathematics for Machine Learning | Companion webpage to the book “Mathematics for Machine Learning”. Copyright 2020 by Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong. Published by Cambridge University Press."
+      "sourceTitle": "Robotics: Science and Systems - Online Proceedings"
+    },
+    {
+      "id": "open3d",
+      "url": "https://www.open3d.org/docs/release/",
+      "status": "robots-unavailable"
     },
     {
       "id": "arduino",
       "url": "https://docs.arduino.cc/",
       "status": "ok",
       "sourceTitle": "Arduino Documentation"
+    },
+    {
+      "id": "mathematics",
+      "url": "https://mml-book.github.io/",
+      "status": "ok",
+      "sourceTitle": "Mathematics for Machine Learning | Companion webpage to the book “Mathematics for Machine Learning”. Copyright 2020 by Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong. Published by Cambridge University Press."
     }
   ]
 }
