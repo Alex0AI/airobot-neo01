@@ -1,18 +1,6 @@
 {
-  "generatedAt": "2026-12-20T08:14:54.854Z",
+  "generatedAt": "2026-12-21T08:59:06.630Z",
   "results": [
-    {
-      "id": "mit-underactuated",
-      "url": "https://underactuated.mit.edu/",
-      "status": "ok",
-      "sourceTitle": "Underactuated Robotics"
-    },
-    {
-      "id": "mit-manipulation",
-      "url": "https://manipulation.mit.edu/",
-      "status": "ok",
-      "sourceTitle": "Robotic Manipulation"
-    },
     {
       "id": "modern-robotics",
       "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/",
@@ -56,6 +44,12 @@
       "sourceTitle": "robotics-course (Robotics Course)"
     },
     {
+      "id": "lerobot-docs",
+      "url": "https://huggingface.co/docs/lerobot/index",
+      "status": "ok",
+      "sourceTitle": "LeRobot · Hugging Face"
+    },
+    {
       "id": "lerobot-code",
       "url": "https://github.com/huggingface/lerobot",
       "status": "ok",
@@ -66,6 +60,16 @@
       "url": "https://isaac-sim.github.io/IsaacLab/",
       "status": "ok",
       "sourceTitle": "Redirecting to the latest Isaac Lab documentation"
+    },
+    {
+      "id": "mit-manipulation",
+      "url": "https://manipulation.mit.edu/",
+      "status": "robots-unavailable"
+    },
+    {
+      "id": "mit-underactuated",
+      "url": "https://underactuated.mit.edu/",
+      "status": "robots-unavailable"
     },
     {
       "id": "isaacsim",
@@ -80,10 +84,10 @@
       "sourceTitle": "Overview - MuJoCo Documentation"
     },
     {
-      "id": "lerobot-docs",
-      "url": "https://huggingface.co/docs/lerobot/index",
+      "id": "pinocchio",
+      "url": "https://github.com/stack-of-tasks/pinocchio",
       "status": "ok",
-      "sourceTitle": "LeRobot · Hugging Face"
+      "sourceTitle": "GitHub - stack-of-tasks/pinocchio: A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives · GitHub"
     },
     {
       "id": "drake",
@@ -92,16 +96,15 @@
       "sourceTitle": "Drake: Model-Based Design and Verification for Robotics"
     },
     {
-      "id": "pinocchio",
-      "url": "https://github.com/stack-of-tasks/pinocchio",
-      "status": "ok",
-      "sourceTitle": "GitHub - stack-of-tasks/pinocchio: A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives · GitHub"
-    },
-    {
       "id": "ompl",
       "url": "https://ompl.kavrakilab.org/",
       "status": "ok",
       "sourceTitle": "ompl_doc: The Open Motion Planning Library"
+    },
+    {
+      "id": "opencv",
+      "url": "https://docs.opencv.org/4.x/d9/df8/tutorial_root.html",
+      "status": "http-403"
     },
     {
       "id": "orbslam",
@@ -110,26 +113,21 @@
       "sourceTitle": "GitHub - UZ-SLAMLab/ORB_SLAM3: ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial and Multi-Map SLAM · GitHub"
     },
     {
-      "id": "opencv",
-      "url": "https://docs.opencv.org/4.x/d9/df8/tutorial_root.html",
-      "status": "http-403"
-    },
-    {
       "id": "slam-toolbox",
       "url": "https://github.com/SteveMacenski/slam_toolbox",
       "status": "ok",
       "sourceTitle": "GitHub - SteveMacenski/slam_toolbox: Slam Toolbox for lifelong mapping and localization in potentially massive maps with ROS · GitHub"
     },
     {
+      "id": "d2l",
+      "url": "https://zh.d2l.ai/",
+      "status": "http-403"
+    },
+    {
       "id": "spinningup",
       "url": "https://spinningup.openai.com/en/latest/",
       "status": "ok",
       "sourceTitle": "Welcome to Spinning Up in Deep RL! — Spinning Up documentation"
-    },
-    {
-      "id": "d2l",
-      "url": "https://zh.d2l.ai/",
-      "status": "http-403"
     },
     {
       "id": "cs231n",
@@ -150,16 +148,16 @@
       "sourceTitle": "Welcome to PythonRobotics’s documentation! — PythonRobotics documentation"
     },
     {
-      "id": "turtlebot",
-      "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/overview/",
-      "status": "ok",
-      "sourceTitle": "TurtleBot3"
-    },
-    {
       "id": "reachy",
       "url": "https://docs.pollen-robotics.com/",
       "status": "ok",
       "sourceTitle": "Reachy 2 Documentation | Reachy 2"
+    },
+    {
+      "id": "turtlebot",
+      "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/overview/",
+      "status": "ok",
+      "sourceTitle": "TurtleBot3"
     },
     {
       "id": "ardupilot",
@@ -168,16 +166,16 @@
       "sourceTitle": "ArduPilot Documentation — ArduPilot documentation"
     },
     {
-      "id": "openx",
-      "url": "https://robotics-transformer-x.github.io/",
-      "status": "ok",
-      "sourceTitle": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models"
-    },
-    {
       "id": "px4",
       "url": "https://docs.px4.io/main/en/",
       "status": "ok",
       "sourceTitle": "PX4 Autopilot User Guide | PX4 Guide (main)"
+    },
+    {
+      "id": "openx",
+      "url": "https://robotics-transformer-x.github.io/",
+      "status": "ok",
+      "sourceTitle": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models"
     },
     {
       "id": "droid",
@@ -216,15 +214,16 @@
       "sourceTitle": "Datasets – Hugging Face"
     },
     {
+      "id": "rss",
+      "url": "https://roboticsproceedings.org/",
+      "status": "ok",
+      "sourceTitle": "One moment, please..."
+    },
+    {
       "id": "arduino",
       "url": "https://docs.arduino.cc/",
       "status": "ok",
       "sourceTitle": "Arduino Documentation"
-    },
-    {
-      "id": "open3d",
-      "url": "https://www.open3d.org/docs/release/",
-      "status": "robots-unavailable"
     },
     {
       "id": "mathematics",
@@ -233,8 +232,8 @@
       "sourceTitle": "Mathematics for Machine Learning | Companion webpage to the book “Mathematics for Machine Learning”. Copyright 2020 by Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong. Published by Cambridge University Press."
     },
     {
-      "id": "rss",
-      "url": "https://roboticsproceedings.org/",
+      "id": "open3d",
+      "url": "https://www.open3d.org/docs/release/",
       "status": "robots-unavailable"
     }
   ]
