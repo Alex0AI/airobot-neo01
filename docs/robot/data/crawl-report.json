@@ -1,17 +1,11 @@
 {
-  "generatedAt": "2026-12-22T08:58:24.905Z",
+  "generatedAt": "2026-12-23T08:50:05.274Z",
   "results": [
     {
       "id": "mit-underactuated",
       "url": "https://underactuated.mit.edu/",
       "status": "ok",
       "sourceTitle": "Underactuated Robotics"
-    },
-    {
-      "id": "mit-manipulation",
-      "url": "https://manipulation.mit.edu/",
-      "status": "ok",
-      "sourceTitle": "Robotic Manipulation"
     },
     {
       "id": "modern-robotics",
@@ -24,6 +18,12 @@
       "url": "https://docs.ros.org/en/jazzy/Tutorials.html",
       "status": "ok",
       "sourceTitle": "Tutorials — ROS 2 Documentation: Jazzy documentation"
+    },
+    {
+      "id": "mit-manipulation",
+      "url": "https://manipulation.mit.edu/",
+      "status": "ok",
+      "sourceTitle": "Robotic Manipulation"
     },
     {
       "id": "ros2-rolling",
@@ -86,16 +86,16 @@
       "sourceTitle": "LeRobot · Hugging Face"
     },
     {
-      "id": "drake",
-      "url": "https://drake.mit.edu/",
-      "status": "ok",
-      "sourceTitle": "Drake: Model-Based Design and Verification for Robotics"
-    },
-    {
       "id": "pinocchio",
       "url": "https://github.com/stack-of-tasks/pinocchio",
       "status": "ok",
       "sourceTitle": "GitHub - stack-of-tasks/pinocchio: A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives · GitHub"
+    },
+    {
+      "id": "drake",
+      "url": "https://drake.mit.edu/",
+      "status": "ok",
+      "sourceTitle": "Drake: Model-Based Design and Verification for Robotics"
     },
     {
       "id": "ompl",
@@ -174,16 +174,16 @@
       "sourceTitle": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models"
     },
     {
-      "id": "px4",
-      "url": "https://docs.px4.io/main/en/",
-      "status": "ok",
-      "sourceTitle": "PX4 Autopilot User Guide | PX4 Guide (main)"
-    },
-    {
       "id": "droid",
       "url": "https://droid-dataset.github.io/",
       "status": "ok",
       "sourceTitle": "DROID: A Large-Scale In-the-Wild Robot Manipulation Dataset"
+    },
+    {
+      "id": "px4",
+      "url": "https://docs.px4.io/main/en/",
+      "status": "ok",
+      "sourceTitle": "PX4 Autopilot User Guide | PX4 Guide (main)"
     },
     {
       "id": "robomimic",
@@ -216,6 +216,11 @@
       "sourceTitle": "Datasets – Hugging Face"
     },
     {
+      "id": "open3d",
+      "url": "https://www.open3d.org/docs/release/",
+      "status": "robots-unavailable"
+    },
+    {
       "id": "rss",
       "url": "https://roboticsproceedings.org/",
       "status": "ok",
@@ -226,11 +231,6 @@
       "url": "https://docs.arduino.cc/",
       "status": "ok",
       "sourceTitle": "Arduino Documentation"
-    },
-    {
-      "id": "open3d",
-      "url": "https://www.open3d.org/docs/release/",
-      "status": "robots-unavailable"
     },
     {
       "id": "mathematics",
