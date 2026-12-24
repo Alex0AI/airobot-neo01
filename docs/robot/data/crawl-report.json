@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-23T08:50:05.274Z",
+  "generatedAt": "2026-12-24T08:54:46.446Z",
   "results": [
     {
       "id": "mit-underactuated",
       "url": "https://underactuated.mit.edu/",
       "status": "ok",
       "sourceTitle": "Underactuated Robotics"
+    },
+    {
+      "id": "mit-manipulation",
+      "url": "https://manipulation.mit.edu/",
+      "status": "ok",
+      "sourceTitle": "Robotic Manipulation"
     },
     {
       "id": "modern-robotics",
@@ -18,12 +24,6 @@
       "url": "https://docs.ros.org/en/jazzy/Tutorials.html",
       "status": "ok",
       "sourceTitle": "Tutorials — ROS 2 Documentation: Jazzy documentation"
-    },
-    {
-      "id": "mit-manipulation",
-      "url": "https://manipulation.mit.edu/",
-      "status": "ok",
-      "sourceTitle": "Robotic Manipulation"
     },
     {
       "id": "ros2-rolling",
@@ -68,22 +68,22 @@
       "sourceTitle": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning · GitHub"
     },
     {
-      "id": "isaacsim",
-      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/",
-      "status": "ok",
-      "sourceTitle": "What Is Isaac Sim? — Isaac Sim Documentation"
-    },
-    {
       "id": "mujoco",
       "url": "https://mujoco.readthedocs.io/en/stable/overview.html",
       "status": "ok",
       "sourceTitle": "Overview - MuJoCo Documentation"
     },
     {
-      "id": "lerobot-docs",
-      "url": "https://huggingface.co/docs/lerobot/index",
+      "id": "isaacsim",
+      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/",
       "status": "ok",
-      "sourceTitle": "LeRobot · Hugging Face"
+      "sourceTitle": "What Is Isaac Sim? — Isaac Sim Documentation"
+    },
+    {
+      "id": "drake",
+      "url": "https://drake.mit.edu/",
+      "status": "ok",
+      "sourceTitle": "Drake: Model-Based Design and Verification for Robotics"
     },
     {
       "id": "pinocchio",
@@ -92,10 +92,10 @@
       "sourceTitle": "GitHub - stack-of-tasks/pinocchio: A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives · GitHub"
     },
     {
-      "id": "drake",
-      "url": "https://drake.mit.edu/",
+      "id": "lerobot-docs",
+      "url": "https://huggingface.co/docs/lerobot/index",
       "status": "ok",
-      "sourceTitle": "Drake: Model-Based Design and Verification for Robotics"
+      "sourceTitle": "LeRobot · Hugging Face"
     },
     {
       "id": "ompl",
@@ -168,6 +168,12 @@
       "sourceTitle": "ArduPilot Documentation — ArduPilot documentation"
     },
     {
+      "id": "px4",
+      "url": "https://docs.px4.io/main/en/",
+      "status": "ok",
+      "sourceTitle": "PX4 Autopilot User Guide | PX4 Guide (main)"
+    },
+    {
       "id": "openx",
       "url": "https://robotics-transformer-x.github.io/",
       "status": "ok",
@@ -178,12 +184,6 @@
       "url": "https://droid-dataset.github.io/",
       "status": "ok",
       "sourceTitle": "DROID: A Large-Scale In-the-Wild Robot Manipulation Dataset"
-    },
-    {
-      "id": "px4",
-      "url": "https://docs.px4.io/main/en/",
-      "status": "ok",
-      "sourceTitle": "PX4 Autopilot User Guide | PX4 Guide (main)"
     },
     {
       "id": "robomimic",
@@ -216,15 +216,15 @@
       "sourceTitle": "Datasets – Hugging Face"
     },
     {
-      "id": "open3d",
-      "url": "https://www.open3d.org/docs/release/",
-      "status": "robots-unavailable"
-    },
-    {
       "id": "rss",
       "url": "https://roboticsproceedings.org/",
       "status": "ok",
       "sourceTitle": "Robotics: Science and Systems - Online Proceedings"
+    },
+    {
+      "id": "open3d",
+      "url": "https://www.open3d.org/docs/release/",
+      "status": "robots-unavailable"
     },
     {
       "id": "arduino",
