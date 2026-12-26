@@ -1,17 +1,29 @@
 {
-  "generatedAt": "2026-12-25T09:04:19.753Z",
+  "generatedAt": "2026-12-26T08:42:26.196Z",
   "results": [
     {
-      "id": "ros2-jazzy",
-      "url": "https://docs.ros.org/en/jazzy/Tutorials.html",
+      "id": "mit-underactuated",
+      "url": "https://underactuated.mit.edu/",
       "status": "ok",
-      "sourceTitle": "Tutorials — ROS 2 Documentation: Jazzy documentation"
+      "sourceTitle": "Underactuated Robotics"
+    },
+    {
+      "id": "mit-manipulation",
+      "url": "https://manipulation.mit.edu/",
+      "status": "ok",
+      "sourceTitle": "Robotic Manipulation"
     },
     {
       "id": "modern-robotics",
       "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/",
       "status": "ok",
       "sourceTitle": "Book Pages – Modern Robotics"
+    },
+    {
+      "id": "ros2-jazzy",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials.html",
+      "status": "ok",
+      "sourceTitle": "Tutorials — ROS 2 Documentation: Jazzy documentation"
     },
     {
       "id": "ros2-rolling",
@@ -44,10 +56,10 @@
       "sourceTitle": "robotics-course (Robotics Course)"
     },
     {
-      "id": "lerobot-docs",
-      "url": "https://huggingface.co/docs/lerobot/index",
+      "id": "isaaclab",
+      "url": "https://isaac-sim.github.io/IsaacLab/",
       "status": "ok",
-      "sourceTitle": "LeRobot · Hugging Face"
+      "sourceTitle": "Redirecting to the latest Isaac Lab documentation"
     },
     {
       "id": "lerobot-code",
@@ -56,26 +68,10 @@
       "sourceTitle": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning · GitHub"
     },
     {
-      "id": "mit-manipulation",
-      "url": "https://manipulation.mit.edu/",
-      "status": "robots-unavailable"
-    },
-    {
-      "id": "mit-underactuated",
-      "url": "https://underactuated.mit.edu/",
-      "status": "robots-unavailable"
-    },
-    {
-      "id": "isaaclab",
-      "url": "https://isaac-sim.github.io/IsaacLab/",
+      "id": "isaacsim",
+      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/",
       "status": "ok",
-      "sourceTitle": "Redirecting to the latest Isaac Lab documentation"
-    },
-    {
-      "id": "drake",
-      "url": "https://drake.mit.edu/",
-      "status": "ok",
-      "sourceTitle": "Drake: Model-Based Design and Verification for Robotics"
+      "sourceTitle": "What Is Isaac Sim? — Isaac Sim Documentation"
     },
     {
       "id": "mujoco",
@@ -84,10 +80,16 @@
       "sourceTitle": "Overview - MuJoCo Documentation"
     },
     {
-      "id": "isaacsim",
-      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/",
+      "id": "lerobot-docs",
+      "url": "https://huggingface.co/docs/lerobot/index",
       "status": "ok",
-      "sourceTitle": "What Is Isaac Sim? — Isaac Sim Documentation"
+      "sourceTitle": "LeRobot · Hugging Face"
+    },
+    {
+      "id": "drake",
+      "url": "https://drake.mit.edu/",
+      "status": "ok",
+      "sourceTitle": "Drake: Model-Based Design and Verification for Robotics"
     },
     {
       "id": "pinocchio",
@@ -211,7 +213,7 @@
       "id": "rss",
       "url": "https://roboticsproceedings.org/",
       "status": "ok",
-      "sourceTitle": "One moment, please..."
+      "sourceTitle": "Robotics: Science and Systems - Online Proceedings"
     },
     {
       "id": "lerobot-data",
@@ -225,16 +227,16 @@
       "status": "robots-unavailable"
     },
     {
-      "id": "mathematics",
-      "url": "https://mml-book.github.io/",
-      "status": "ok",
-      "sourceTitle": "Mathematics for Machine Learning | Companion webpage to the book “Mathematics for Machine Learning”. Copyright 2020 by Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong. Published by Cambridge University Press."
-    },
-    {
       "id": "arduino",
       "url": "https://docs.arduino.cc/",
       "status": "ok",
       "sourceTitle": "Arduino Documentation"
+    },
+    {
+      "id": "mathematics",
+      "url": "https://mml-book.github.io/",
+      "status": "ok",
+      "sourceTitle": "Mathematics for Machine Learning | Companion webpage to the book “Mathematics for Machine Learning”. Copyright 2020 by Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong. Published by Cambridge University Press."
     }
   ]
 }
