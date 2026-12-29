@@ -9,7 +9,7 @@
 .desk h2 {font-size:18px;letter-spacing:.02em;font-weight:700}
 .desk-cover {
  grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;
- background:var(--diagram),var(--plum);background-position:49% center;background-size:42% auto;
+ background:url("../orbit.svg") no-repeat center,var(--plum);background-position:49% center;background-size:42% auto;
  color:#fff9ee;padding:28px 32px;border-radius:20px;gap:16px;
 }
 .desk-intro {min-width:0;max-width:40%;overflow-wrap:anywhere}
@@ -80,7 +80,7 @@
 }
 @media(max-width:640px){
  .desk {display:flex;flex-direction:column;align-items:stretch;padding:12px 12px 76px}
- .desk-cover {background:var(--diagram),var(--plum);background-size:50% auto;background-position:right -20px top 21px;display:block;padding:18px;border-radius:14px}
+ .desk-cover {background:url("../orbit.svg") no-repeat center,var(--plum);background-size:50% auto;background-position:right -20px top 21px;display:block;padding:18px;border-radius:14px}
  .desk-intro {max-width:none}
  .desk-intro p {max-width:60%}
  .desk-intro small {font-size:9px}

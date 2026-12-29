@@ -143,3 +143,11 @@ body.axis-robot.light,body.axis-platform:not(.dark) {
  .axis-robot .brand {font-size:15px}
  .axis-platform .global-header .brand {font-size:15px}
 }
+/* Let the live map take the stage when WebGL is unavailable. */
+.axis-robot .visual-area:has(#fallback:not([hidden])) {display:flex;flex-direction:column;gap:6px}
+.axis-robot #viewport:has(#fallback:not([hidden])) {min-height:0;background:var(--raised)}
+.axis-robot #viewport:has(#fallback:not([hidden])) :is(.viewport-label,.viewport-bottom,canvas) {display:none}
+.axis-robot #fallback:not([hidden]) {position:static;background:none;padding:10px;color:var(--text);font-size:12px}
+.axis-robot .visual-area:has(#fallback:not([hidden])) .map-panel {display:flex;align-items:center;gap:6px}
+.axis-robot .visual-area:has(#fallback:not([hidden])) canvas {width:min(100%,380px);height:auto}
+.axis-robot .visual-area:has(#fallback:not([hidden])) .map-legend {gap:22px}
