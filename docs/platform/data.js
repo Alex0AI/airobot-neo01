@@ -16,7 +16,7 @@ export const agentTemplates=[
 ].map(([id,title,category,description,icon,prompt],i)=>({id:'template-'+id,title,category,description,icon,prompt,template:true,visibility:'local',createdAt:'2026-12-10T00:00:00Z',rank:i,price:0}));
 export const productExamples=[
  {id:'reference-drone',title:'空中灵巧手 · 具身开发方案',category:'具身设备',description:'用于讨论感知、抓取、航线与现场集成的参考方案。非在售商品，无库存或交付承诺。',icon:'✣',specs:'飞行平台 / 感知模块 / 灵巧爪 / 集成验证',reference:true,price:null},
- {id:'reference-arm',title:'机器人教学机械臂套件',category:'教学设备',description:'用于机器人课程与模仿学习的设备需求示例。可添加到询价单并说明具体要求。',icon:'⌁',specs:'关节控制 / 遥操作 / 数据录制 / 课程资料',reference:true,price:null},
+ {id:'reference-arm',title:'机器人教学机械臂套件',category:'教学设备',description:'用于课程图谱与模仿学习的设备需求示例。可添加到询价单并说明具体要求。',icon:'⌁',specs:'关节控制 / 遥操作 / 数据录制 / 课程资料',reference:true,price:null},
  {id:'reference-rover',title:'自主导航实验平台',category:'移动机器人',description:'面向 ROS 2、建图、定位和路径规划的实验平台需求示例。',icon:'▧',specs:'移动底盘 / 激光雷达 / ROS 2 / 仿真环境',reference:true,price:null},
  {id:'reference-kit',title:'开发者工具与传感器包',category:'随身装备',description:'用于收集实验工具和传感器的采购需求示例，具体清单由使用者维护。',icon:'▣',specs:'开发板 / 传感器 / 连接线 / 实验工具',reference:true,price:null}
 ];
@@ -27,11 +27,11 @@ export const cases=[
  {id:'case-course',title:'制作一节机器人入门课程',category:'写作',description:'把教学目标、先修知识、实验操作和练习题组织成课程。',deliverables:['课程教案','实验步骤','练习与参考答案'],steps:['确定学习目标','收集官方资料','设计实验步骤','制作练习题','核对版本和引用'],example:true}
 ];
 export const navGroups=[
- ['工作空间',[['workbench','▦','主工作台'],['calendar','□','日历'],['projects','▱','项目'],['devices','⌘','设备中心']]],
- ['探索与协作',[['agents','✧','智能体集市'],['bounty-hall','◎','任务大厅'],['shop','▢','商城'],['activities','▤','活动'],['feed','⌁','动态'],['showcase','◇','最佳实践']]],
+ ['工作空间',[['workbench','▦','主项目空间'],['calendar','□','日历'],['projects','▱','项目'],['devices','⌘','设备库']]],
+ ['探索与协作',[['agents','✧','智能体库'],['bounty-hall','◎','协作大厅'],['shop','▢','商城'],['activities','▤','活动'],['feed','⌁','动态'],['showcase','◇','案例精选']]],
  ['我的账户',[['inbox','♧','消息中心'],['wallet','◫','钱包与账单'],['profile','○','个人中心'],['feedback','◌','意见反馈'],['changelog','≡','更新日志'],['settings','⚙','服务与数据设置']]]
 ];
-export const pageTitles={home:'AIROBOT 平台',workbench:'主工作台',calendar:'日历',projects:'项目',project:'项目详情',task:'任务详情',devices:'设备中心',agents:'智能体集市','agents/create':'创建智能体','agents/my':'我的智能体',agent:'智能体详情','bounty-hall':'任务大厅',publish:'发布任务',bounty:'任务交付',shop:'商城','shop/cart':'询价清单','shop/orders':'我的订单','shop/sell':'我的商品','shop/sell/orders':'发货订单','shop/inquiries':'商城咨询',product:'商品详情',order:'订单详情',activities:'活动',activity:'活动详情','activities/create':'发起活动',feed:'动态',showcase:'最佳实践',work:'作品详情','showcase/upload':'上传作品',inbox:'消息中心',wallet:'钱包与账单',pricing:'定价',profile:'个人中心',user:'公开主页',feedback:'意见反馈',changelog:'更新日志',settings:'服务与数据设置',academy:'学习空间','academy/assessment':'学习偏好探索','academy/campus':'探索园区','academy/cabin':'任务舱','academy/mentor':'导师台','academy/reports':'报告与说明',terms:'使用说明',privacy:'隐私说明',login:'登录 / 注册'};
+export const pageTitles={home:'AIROBOT 平台',workbench:'主项目空间',calendar:'日历',projects:'项目',project:'项目详情',task:'任务详情',devices:'设备库',agents:'智能体库','agents/create':'创建智能体','agents/my':'我的智能体',agent:'智能体详情','bounty-hall':'协作大厅',publish:'发布任务',bounty:'任务交付',shop:'商城','shop/cart':'询价清单','shop/orders':'我的订单','shop/sell':'我的商品','shop/sell/orders':'发货订单','shop/inquiries':'商城咨询',product:'商品详情',order:'订单详情',activities:'活动',activity:'活动详情','activities/create':'发起活动',feed:'动态',showcase:'案例精选',work:'作品详情','showcase/upload':'上传作品',inbox:'消息中心',wallet:'钱包与账单',pricing:'定价',profile:'个人中心',user:'公开主页',feedback:'意见反馈',changelog:'更新日志',settings:'服务与数据设置',academy:'研习室','academy/assessment':'学习偏好探索','academy/campus':'探索园区','academy/cabin':'任务舱','academy/mentor':'导师台','academy/reports':'报告与说明',terms:'使用说明',privacy:'隐私说明',login:'登录 / 注册'};
 export const routeInventory=Object.keys(pageTitles);
 export const assessmentAxes=[['探索动力','愿意主动提出问题并尝试新的方法。'],['人机协作','能够向 AI 清楚表达需求并检查结果。'],['系统思考','愿意拆解复杂问题并寻找因果关系。'],['创造实践','喜欢制作原型、实验或创意作品。'],['沟通共情','会倾听他人并理解不同使用场景。'],['项目推进','能够安排计划、复盘并持续改进。']];
 export const missions=[{id:'navigation',title:'自主导航实验',track:'机器人',brief:'在仿真环境定义起点、目标与障碍条件，并记录导航结果。',evidence:['任务与场景说明','路线与障碍记录','仿真验收回执']},{id:'design',title:'为真实需求设计机器人',track:'产品',brief:'访谈一位使用者，分析任务场景，并制作机器人交互原型。',evidence:['访谈记录','需求与约束','设计说明与原型']},{id:'research',title:'机器人学习小课题',track:'科研',brief:'选取公开课程或论文，明确研究问题并整理可复现的验证计划。',evidence:['研究问题','资料来源','实验与复现计划']}];

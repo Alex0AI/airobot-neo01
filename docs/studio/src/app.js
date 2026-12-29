@@ -17,7 +17,7 @@ function render(){const next=currentRoute(),changed=next!==route;route=next;cons
  if(route.startsWith('console/')){const page=route.split('/')[1];content=consolePage(page);title=consoleNav.find(x=>x[1]===page)?.[0]||'Not found';}
  else {let body;if(!route){body=home();title='The Personal Computer for Physical AI';}else if(route==='demo'){body=demoPage();title='Interactive Demo';}else if(route==='early-access'){body=earlyAccess();title='Early Access';}else if(route.startsWith('docs/')){const slug=route.split('/')[1];body=docsPage(slug);title=docs.find(d=>d[0]===slug)?.[1]||'Documentation';}else if(pages[route]){body=publicPage(route);title=pages[route].label||route.replaceAll('-',' ');}else{body=notFound();title='Page not found';}content=header(route)+body+footer();}
  const active=document.activeElement;const focusId=active?.id;const selection=active?.selectionStart;
- app.innerHTML=content;document.title=title+' · AIROBOT';
+ app.innerHTML=content;document.title=title+' · AXIS Dev';
  if(!changed){if(document.querySelector('#table-search'))document.querySelector('#table-search').value=search;if(document.querySelector('#table-filter'))document.querySelector('#table-filter').value=filter;filterTable();if(focusId){const target=document.getElementById(focusId);target?.focus({preventScroll:true});if(typeof selection==='number'&&target?.type==='search')target.setSelectionRange(selection,selection);}}
  if(changed){window.scrollTo(0,0);document.querySelector('#main')?.focus({preventScroll:true});}
 }

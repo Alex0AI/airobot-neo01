@@ -1,0 +1,145 @@
+/* AXIS — shared identity */
+:root {
+ --plum:#282134; --ember:#ff7648; --paper:#f6f4ef; --lilac:#eae3fa;
+ --rule:#dcd6d1; --violet:#634493; --ink-dark:#251f30;
+ --diagram:url('./orbit.svg') no-repeat right 5% center;
+}
+body {font-family:Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif; accent-color:var(--violet)}
+.axis-robot,.axis-platform.dark {
+ --bg:#1b1722;--panel:#272232;--white:#30293b;--bg2:#211c2c;--raised:#383044;--border:#51455e;
+ --text:#fcf8f1;--muted:#c2b8cd;--ink:var(--text);--accent:#ffad89;--primary:#714aa4;--soft:#443354;--line:var(--border);
+}
+body.axis-robot.light,body.axis-platform:not(.dark) {
+ --bg:var(--paper);--panel:#fffefa;--white:white;--bg2:#f0edf4;--raised:#f4f1f6;--border:var(--rule);
+ --text:var(--ink-dark);--ink:var(--text);--muted:#685f71;--accent:var(--violet);--primary:#433259;--line:var(--border);
+ --soft:var(--lilac);
+}
+.axis-robot,.axis-platform {background:var(--bg);--cyan:var(--ember);--shadow:0 4px 16px #34264308}
+.axis-robot .topbar,.axis-platform .global-header {background:var(--plum);color:white;border-color:#50435c}
+.axis-robot .brand,.axis-platform .brand {color:white;letter-spacing:.06em;font:900 21px Arial,sans-serif}
+.axis-robot .topbar nav>a,.axis-platform .global-header nav>a,.axis-robot .language-control select,
+.axis-robot .platform-more summary,.axis-platform .header-more summary,.axis-platform .header-notification {color:#ddd6ea}
+.axis-robot .language-control option {background:var(--panel);color:var(--text)}
+.axis-robot .topbar nav>a:is(.active,:hover),.axis-platform .global-header nav>a:is(.active,:hover) {color:white;background:#493e59;border-radius:5px;box-shadow:inset 0 -2px var(--ember)}
+.axis-robot .avatar,.axis-platform .avatar {background:var(--ember);color:#261f31;font-weight:800}
+.mast,.axis-robot .learn-hero,.axis-platform .work-title {
+ background:var(--diagram),var(--plum);background-size:auto 100%;color:#fff9ef;text-align:start;
+}
+.mast {padding:20px 3vw 24px}
+.mast small,.axis-robot .learn-hero .section-tag,.axis-platform .work-title:before {font:600 11px monospace;letter-spacing:.14em;color:#ffab86;background:none;border:0;padding:0}
+.mast h1 {font-size:clamp(26px,2.5vw,42px);letter-spacing:.02em;margin:4px 0;line-height:1.35}
+.mast p,.axis-robot .learn-hero>p {margin:0;color:#d7ccdf;font-size:13px;max-width:56%}
+.immersive .mast {display:none}
+.axis-robot .work-toolbar,.axis-robot .steps,.axis-robot .workspace {max-width:1920px;margin:auto;padding-inline:3vw}
+.axis-robot .work-toolbar {min-height:unset;padding-block:12px;flex-wrap:wrap}
+.axis-robot .demo-tag {width:auto;padding:0}
+.axis-robot :is(button,select){border-radius:7px}
+.axis-robot .steps {border:0;counter-reset:step;gap:0}
+.axis-robot .steps button {background:var(--panel);border-radius:0;counter-increment:step;min-height:52px;gap:10px}
+.axis-robot .steps button:before {content:"0" counter(step);font:600 13px monospace;color:var(--muted)}
+.axis-robot .steps button:first-child {border-radius:10px 0 0 10px}
+.axis-robot .steps button:last-child {border-radius:0 10px 10px 0}
+.axis-robot .steps button.selected,.axis-robot .tool-tabs button.selected {background:var(--plum);color:white;box-shadow:none;border-color:#59496d}
+.axis-robot .steps button.selected:before {color:var(--ember)}
+.axis-robot .steps button.selected span {color:#d7ccdf}
+.axis-robot .workspace {padding-top:2px}
+.stage-column,.operation-panel,.learning-main {min-width:0}
+.axis-robot :is(.stage-panel,.operation-panel,.resource-card,.modes) {background:var(--panel);border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow)}
+.modes,.scene-bar {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.modes {padding:8px;margin-bottom:10px}
+.axis-robot .tool-tabs,.axis-robot .quick-actions {margin:0;gap:5px}
+.axis-robot .tool-tabs button,.axis-robot .quick-actions button {min-height:34px;padding:6px 10px;font-size:12px}
+.axis-robot .tool-tabs button:not(.selected) {background:transparent;border-color:transparent}
+.axis-robot .tool-tabs button:hover {border-color:var(--accent)}
+.axis-robot .views button.selected,.axis-robot .scene-tabs button.selected {background:var(--lilac);color:#493169;border-color:#d6c8ed}
+.scene-bar {margin-bottom:12px}
+.axis-robot .quick-actions .primary,.axis-robot .generate,.axis-robot [data-action=start] {background:var(--ember);border-color:transparent;color:#25172a;font-weight:700}
+.axis-robot .primary:hover,.axis-robot [data-action=start]:hover {filter:brightness(1.08)}
+.axis-robot #viewport,.axis-robot .map-panel {background:#30293f;color:#eee6fa;border-radius:10px;border:none}
+.axis-robot .map-legend,.axis-robot .sim-watermark {color:#ffbc9f}
+.axis-robot .viewport-label,.axis-robot .viewport-bottom span {background:#282134df;color:white;padding:5px 8px;border-radius:5px}
+.axis-robot .live-dot {background:var(--ember)}
+.axis-robot .hint {font-size:11px;color:var(--muted);margin:6px 0}
+.axis-robot .panel-title h2 {font-size:20px;font-weight:700}
+.axis-robot .command-input,.axis-robot .metric {background:var(--raised)}
+.axis-robot .learn-hero {padding:38px 6vw;background-size:min(47%,680px) auto}
+.axis-robot .learn-hero h1 {font-weight:750;margin:0 0 12px}
+.axis-robot .learn-hero em {font-size:.55em;color:#dec9fa;display:block}
+.axis-robot .learn-stats {justify-content:flex-start;gap:3vw;color:#e0d3f3}
+.axis-robot .learn-stats b {color:#ffab86}
+.axis-robot .resource-icon,.axis-robot .resource-tags span,.axis-robot .learning-sidebar button.selected {background:var(--lilac);color:#56347b}
+.axis-robot .resource-card:hover {border-color:var(--accent);transform:translateY(-3px)}
+.axis-robot .path-card,.axis-robot .source-note {background:var(--panel)}
+/* Project space */
+.axis-platform .panel,.axis-platform .goal-box {border-radius:12px;box-shadow:var(--shadow)}
+.axis-platform .work-title {padding:24px;background-size:auto 90%}
+.axis-platform .work-title:before {content:"AXIS  /  PROJECTS"}
+.axis-platform .work-title h1 {font-size:28px;font-weight:750}
+.axis-platform .work-title>span {color:#e2d7f1}
+.axis-platform :is(.work-sidebar,.page-sidebar,.collaboration) {background:var(--panel)}
+.axis-platform .public-hero {background:var(--soft);border-radius:16px;margin-bottom:22px}
+.axis-platform .public-hero h1 {font-weight:750}
+.axis-platform .goal-box {border-top:4px solid var(--ember)}
+/* Motion workshop and developer site */
+.axis-creator,.axis-studio,.axis-legacy {--bg:var(--paper);--ink:var(--ink-dark);--accent:var(--ember);--dark:var(--plum);--line:var(--rule);--muted:#706475}
+.axis-creator .nav-item {color:#ded4ea}
+.axis-creator .nav-item.active,.axis-creator .nav-item:hover,.axis-creator .next-card {background:#453857;color:#fff}
+.axis-creator .project-switch {border-color:#695b79;background:#382d47}
+.axis-creator .project-switch small,.axis-creator .profile small {color:#cbbcdb}
+.axis-creator .topbar {background:#fffefa;border-bottom:1px solid var(--rule)}
+.axis-studio {--paper:#fffefa;--green:var(--violet);--poster-font:Arial,sans-serif}
+.axis-studio .brand-mark {background:none}
+.axis-studio .poster-wordmark {font-weight:900;letter-spacing:-.055em}
+.axis-legacy {--paper:#f6f4ef;--green:var(--ember)}
+.axis-legacy .hero {background:radial-gradient(ellipse at 70% 43%,#dfd2f8,transparent 56%)}
+.axis-legacy .brand {letter-spacing:-.04em}
+@media(max-width:1050px){
+ .axis-robot .toolbar-left {flex:auto}
+ .axis-robot .steps span {display:none}
+ .axis-robot .work-toolbar {gap:6px}
+ .axis-platform .work-title {background-size:40% auto}
+}
+@media(max-width:850px){
+ .axis-robot .topbar nav>a:nth-child(n+4){display:none}
+ .mast,.axis-robot .learn-hero {background-size:42% auto;background-position:right center}
+ .axis-robot .learn-hero {padding:24px 4vw}
+ .axis-robot .topbar {gap:8px}
+ .axis-robot .steps button {justify-content:center;gap:5px}
+ .axis-robot .toolbar-right {margin:0}
+}
+@media(max-width:600px){
+ .axis-robot .brand,.axis-platform .brand {font-size:16px}
+ .mast {padding:16px 4vw;background-position:right -32px top 12px;background-size:53% auto}
+ .mast h1 {font-size:21px}.mast small {font-size:9px}
+ .mast p,.axis-robot .learn-hero>p {max-width:none;font-size:11px;margin-top:10px}
+ .axis-robot .learn-hero {background-position:right -20px top 24px}
+ .axis-robot .learn-hero h1 {font-size:24px}
+ .axis-robot .learn-stats {margin-top:14px;gap:12px}
+ .axis-robot .toolbar-left,.axis-robot .toolbar-right {gap:4px;flex-wrap:wrap}
+ .axis-robot .toolbar-left button,.axis-robot .toolbar-right button {font-size:11px;min-height:30px;padding:4px 6px}
+ .axis-robot .steps button {flex-direction:column;padding:6px 1px;gap:3px;font-size:11px}
+ .axis-robot .steps button:before {font-size:10px}
+ .modes,.scene-bar {gap:4px}
+ .axis-robot .tool-tabs,.axis-robot .quick-actions {width:100%;gap:3px}
+ .axis-robot .tool-tabs button,.axis-robot .quick-actions button {flex:auto;font-size:11px;padding:4px;min-height:32px}
+ .axis-robot .map-panel {display:grid;grid-template-columns:1fr 1fr;gap:5px}
+ .axis-robot .map-panel canvas {grid-row:1/4;grid-column:1}
+ .axis-robot .map-legend {flex-wrap:wrap}
+ .axis-robot .steps button {overflow-wrap:anywhere;min-width:0}
+ .axis-robot .platform-more>div {position:fixed;right:8px;top:48px}
+ .axis-platform .work-title {background-size:38% auto}
+}
+.axis-studio .poster-hero {background:radial-gradient(ellipse at 70% 43%,#4e3b6a,transparent 58%),var(--plum)}
+.axis-robot .toolbar-right {flex-wrap:wrap}
+.axis-robot .steps button:hover {border-color:var(--accent)}
+.axis-robot .steps b {overflow-wrap:anywhere}
+@media(max-width:740px){
+ .axis-robot .topbar nav>a:nth-child(3) {display:none}
+ .axis-robot .language-control select {max-width:74px}
+ .axis-robot .topbar {padding-inline:8px}
+}
+@media(max-width:400px){
+ .axis-robot .topbar nav>a:nth-child(1) {display:none!important}
+ .axis-robot .brand {font-size:15px}
+ .axis-platform .global-header .brand {font-size:15px}
+}

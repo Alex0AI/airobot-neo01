@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 180" fill="none">
+<defs>
+ <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#cabce4" opacity=".5"/></pattern>
+ <g id="motor" stroke="#261f31" stroke-width="2.5"><circle r="22" fill="#f7eee2"/><circle r="15" fill="#b6a3dd"/><circle r="9" fill="#342941"/><circle r="4" fill="#ff7448"/></g>
+</defs>
+<path fill="url(#grid)" d="M0 0h530v180H0z"/>
+<circle cx="310" cy="95" r="78" fill="#ff6839"/>
+<g stroke="#f7e8dc" opacity=".65"><ellipse cx="285" cy="95" rx="221" ry="56" transform="rotate(-14 285 95)"/><path d="M23 90H513M310 0v180" stroke-dasharray="4 6"/><path d="M115 50h16m-8-8v16M440 132h16m-8-8v16"/></g>
+<g stroke="#251e30" stroke-width="3" stroke-linejoin="round" fill="#f7eee2">
+<path d="M320 145h78l9 22h-96z"/><path d="M331 126h55v19h-55z" fill="#baa7df"/>
+<path d="M345 137 281 55l25-18 67 78z"/><path d="m320 72 32 39" stroke-width="8"/><path d="M294 27 190 52l6 29 104-18z"/><path d="M223 57 268 46" stroke-width="6"/>
+<use href="#motor" x="359" y="124"/><use href="#motor" x="296" y="44"/>
+<path d="M180 66h25v29h-25z"/><use href="#motor" transform="translate(192 67) scale(.72)"/>
+<path d="m180 94-16 14 9 15-2-15 15-9h13l14 9-2 15 9-15-16-14z" fill="#c4b0eb"/>
+<path d="m192 115 18 9v21l-18 9-18-9v-21z" fill="#ff7649"/><path d="m174 124 18 9 18-9m-18 9v21"/>
+</g><g fill="#f7eee2" font-family="monospace" font-size="9" letter-spacing="1"><text x="54" y="126">X / Y / Z</text><text x="418" y="52">AXIS 01</text></g></svg>
