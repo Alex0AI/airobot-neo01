@@ -1,12 +1,6 @@
 {
-  "generatedAt": "2026-12-29T09:40:17.974Z",
+  "generatedAt": "2026-12-30T09:23:24.207Z",
   "results": [
-    {
-      "id": "mit-manipulation",
-      "url": "https://manipulation.mit.edu/",
-      "status": "ok",
-      "sourceTitle": "Robotic Manipulation"
-    },
     {
       "id": "mit-underactuated",
       "url": "https://underactuated.mit.edu/",
@@ -18,6 +12,12 @@
       "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/",
       "status": "ok",
       "sourceTitle": "Book Pages – Modern Robotics"
+    },
+    {
+      "id": "mit-manipulation",
+      "url": "https://manipulation.mit.edu/",
+      "status": "ok",
+      "sourceTitle": "Robotic Manipulation"
     },
     {
       "id": "ros2-jazzy",
@@ -56,16 +56,16 @@
       "sourceTitle": "robotics-course (Robotics Course)"
     },
     {
-      "id": "lerobot-code",
-      "url": "https://github.com/huggingface/lerobot",
-      "status": "ok",
-      "sourceTitle": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning · GitHub"
-    },
-    {
       "id": "isaaclab",
       "url": "https://isaac-sim.github.io/IsaacLab/",
       "status": "ok",
       "sourceTitle": "Redirecting to the latest Isaac Lab documentation"
+    },
+    {
+      "id": "lerobot-code",
+      "url": "https://github.com/huggingface/lerobot",
+      "status": "ok",
+      "sourceTitle": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning · GitHub"
     },
     {
       "id": "mujoco",
@@ -121,21 +121,15 @@
       "sourceTitle": "GitHub - SteveMacenski/slam_toolbox: Slam Toolbox for lifelong mapping and localization in potentially massive maps with ROS · GitHub"
     },
     {
-      "id": "open3d",
-      "url": "https://www.open3d.org/docs/release/",
+      "id": "spinningup",
+      "url": "https://spinningup.openai.com/en/latest/",
       "status": "ok",
-      "sourceTitle": "Open3D 0.19.0 documentation"
+      "sourceTitle": "Welcome to Spinning Up in Deep RL! — Spinning Up documentation"
     },
     {
       "id": "d2l",
       "url": "https://zh.d2l.ai/",
       "status": "http-403"
-    },
-    {
-      "id": "spinningup",
-      "url": "https://spinningup.openai.com/en/latest/",
-      "status": "ok",
-      "sourceTitle": "Welcome to Spinning Up in Deep RL! — Spinning Up documentation"
     },
     {
       "id": "cs231n",
@@ -156,16 +150,16 @@
       "sourceTitle": "Welcome to PythonRobotics’s documentation! — PythonRobotics documentation"
     },
     {
-      "id": "reachy",
-      "url": "https://docs.pollen-robotics.com/",
-      "status": "ok",
-      "sourceTitle": "Reachy 2 Documentation | Reachy 2"
-    },
-    {
       "id": "turtlebot",
       "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/overview/",
       "status": "ok",
       "sourceTitle": "TurtleBot3"
+    },
+    {
+      "id": "reachy",
+      "url": "https://docs.pollen-robotics.com/",
+      "status": "ok",
+      "sourceTitle": "Reachy 2 Documentation | Reachy 2"
     },
     {
       "id": "ardupilot",
@@ -216,28 +210,33 @@
       "sourceTitle": "OpenVLA: An Open-Source Vision-Language-Action Model"
     },
     {
-      "id": "lerobot-data",
-      "url": "https://huggingface.co/datasets?other=lerobot",
-      "status": "ok",
-      "sourceTitle": "Datasets – Hugging Face"
-    },
-    {
       "id": "rss",
       "url": "https://roboticsproceedings.org/",
       "status": "ok",
       "sourceTitle": "Robotics: Science and Systems - Online Proceedings"
     },
     {
-      "id": "mathematics",
-      "url": "https://mml-book.github.io/",
+      "id": "lerobot-data",
+      "url": "https://huggingface.co/datasets?other=lerobot",
       "status": "ok",
-      "sourceTitle": "Mathematics for Machine Learning | Companion webpage to the book “Mathematics for Machine Learning”. Copyright 2020 by Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong. Published by Cambridge University Press."
+      "sourceTitle": "Datasets – Hugging Face"
+    },
+    {
+      "id": "open3d",
+      "url": "https://www.open3d.org/docs/release/",
+      "status": "robots-unavailable"
     },
     {
       "id": "arduino",
       "url": "https://docs.arduino.cc/",
       "status": "ok",
       "sourceTitle": "Arduino Documentation"
+    },
+    {
+      "id": "mathematics",
+      "url": "https://mml-book.github.io/",
+      "status": "ok",
+      "sourceTitle": "Mathematics for Machine Learning | Companion webpage to the book “Mathematics for Machine Learning”. Copyright 2020 by Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong. Published by Cambridge University Press."
     }
   ]
 }
