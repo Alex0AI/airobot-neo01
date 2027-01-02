@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T09:50:32.289Z",
+  "generatedAt": "2027-01-02T09:13:19.500Z",
   "results": [
     {
-      "id": "ros2-jazzy",
-      "url": "https://docs.ros.org/en/jazzy/Tutorials.html",
+      "id": "mit-manipulation",
+      "url": "https://manipulation.mit.edu/",
       "status": "ok",
-      "sourceTitle": "Tutorials — ROS 2 Documentation: Jazzy documentation"
+      "sourceTitle": "Robotic Manipulation"
     },
     {
       "id": "mit-underactuated",
@@ -14,16 +14,16 @@
       "sourceTitle": "Underactuated Robotics"
     },
     {
-      "id": "mit-manipulation",
-      "url": "https://manipulation.mit.edu/",
-      "status": "ok",
-      "sourceTitle": "Robotic Manipulation"
-    },
-    {
       "id": "modern-robotics",
       "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/",
       "status": "ok",
       "sourceTitle": "Book Pages – Modern Robotics"
+    },
+    {
+      "id": "ros2-jazzy",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials.html",
+      "status": "ok",
+      "sourceTitle": "Tutorials — ROS 2 Documentation: Jazzy documentation"
     },
     {
       "id": "ros2-rolling",
@@ -56,16 +56,16 @@
       "sourceTitle": "robotics-course (Robotics Course)"
     },
     {
-      "id": "lerobot-code",
-      "url": "https://github.com/huggingface/lerobot",
-      "status": "ok",
-      "sourceTitle": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning · GitHub"
-    },
-    {
       "id": "isaaclab",
       "url": "https://isaac-sim.github.io/IsaacLab/",
       "status": "ok",
       "sourceTitle": "Redirecting to the latest Isaac Lab documentation"
+    },
+    {
+      "id": "lerobot-code",
+      "url": "https://github.com/huggingface/lerobot",
+      "status": "ok",
+      "sourceTitle": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning · GitHub"
     },
     {
       "id": "mujoco",
@@ -104,15 +104,15 @@
       "sourceTitle": "ompl_doc: The Open Motion Planning Library"
     },
     {
-      "id": "opencv",
-      "url": "https://docs.opencv.org/4.x/d9/df8/tutorial_root.html",
-      "status": "http-403"
-    },
-    {
       "id": "orbslam",
       "url": "https://github.com/UZ-SLAMLab/ORB_SLAM3",
       "status": "ok",
       "sourceTitle": "GitHub - UZ-SLAMLab/ORB_SLAM3: ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial and Multi-Map SLAM · GitHub"
+    },
+    {
+      "id": "opencv",
+      "url": "https://docs.opencv.org/4.x/d9/df8/tutorial_root.html",
+      "status": "http-403"
     },
     {
       "id": "slam-toolbox",
@@ -125,6 +125,12 @@
       "url": "https://spinningup.openai.com/en/latest/",
       "status": "ok",
       "sourceTitle": "Welcome to Spinning Up in Deep RL! — Spinning Up documentation"
+    },
+    {
+      "id": "open3d",
+      "url": "https://www.open3d.org/docs/release/",
+      "status": "ok",
+      "sourceTitle": "Open3D 0.19.0 documentation"
     },
     {
       "id": "d2l",
@@ -210,21 +216,16 @@
       "sourceTitle": "OpenVLA: An Open-Source Vision-Language-Action Model"
     },
     {
-      "id": "rss",
-      "url": "https://roboticsproceedings.org/",
-      "status": "ok",
-      "sourceTitle": "One moment, please..."
-    },
-    {
       "id": "lerobot-data",
       "url": "https://huggingface.co/datasets?other=lerobot",
       "status": "ok",
       "sourceTitle": "Datasets – Hugging Face"
     },
     {
-      "id": "open3d",
-      "url": "https://www.open3d.org/docs/release/",
-      "status": "robots-unavailable"
+      "id": "rss",
+      "url": "https://roboticsproceedings.org/",
+      "status": "ok",
+      "sourceTitle": "Robotics: Science and Systems - Online Proceedings"
     },
     {
       "id": "mathematics",
